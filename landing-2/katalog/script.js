@@ -145,6 +145,13 @@
           g.style.transition = '';
         }
       });
+
+      const navbar = document.getElementById('navbar');
+      const filterWrap = document.getElementById('filterWrap');
+      const offset = navbar.offsetHeight + filterWrap.offsetHeight + 24;
+      const main = document.querySelector('.products-main');
+      const top = main.getBoundingClientRect().top + window.scrollY - offset;
+      window.scrollTo({ top, behavior: 'smooth' });
     });
   });
 })();
