@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://enerji-izleme.com/sitemap.xml
