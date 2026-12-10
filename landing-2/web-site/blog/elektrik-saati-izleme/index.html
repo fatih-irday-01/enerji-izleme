@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elektrik Saati İzleme: Çok Tarifeli Sayaçlar | EnerjiIzleme</title>
+  <meta name="description" content="Elektrik saati izleme ile gündüz/gece/hafta sonu tarifeleri, pik saat tüketim optimizasyonu ve otomatik tarife geçişi bildirimi nasıl yapılır? Kapsamlı rehber." />
+  <meta name="keywords" content="elektrik saati izleme, elektrik sayacı, elektrik tüketimi, kWh ölçüm, enerji sayacı" />
+  <link rel="canonical" href="https://enerji-izleme.com/blog/elektrik-saati-izleme/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Elektrik Saati İzleme: Çok Tarifeli Sayaçları Akıllıca Yönetin [2025]" />
+  <meta property="og:description" content="Elektrik saati ve çok tarife yönetimi ile enerji maliyetlerini optimize edin." />
+  <meta property="og:url" content="https://enerji-izleme.com/blog/elektrik-saati-izleme/" />
+  <meta property="og:image" content="https://enerji-izleme.com/assets/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Elektrik Saati İzleme: Çok Tarifeli Sayaçları Akıllıca Yönetin [2025]" />
+  <meta name="twitter:description" content="Elektrik saati ve çok tarife yönetimi ile enerji maliyetlerini optimize edin." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@300;400;500;600;700;800;900&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../assets/style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": "https://enerji-izleme.com/blog/elektrik-saati-izleme/#article",
+        "headline": "Elektrik Saati İzleme: Çok Tarifeli Sayaçları Akıllıca Yönetin [2025]",
+        "description": "Elektrik saati izleme, çok tarife yönetimi ve pik saat optimizasyonu rehberi.",
+        "author": {"@type": "Organization", "name": "EnerjiIzleme Teknik Ekibi"},
+        "publisher": {"@type": "Organization", "name": "EnerjiIzleme", "url": "https://enerji-izleme.com"},
+        "datePublished": "2025-12-05",
+        "dateModified": "2025-12-05",
+        "mainEntityOfPage": "https://enerji-izleme.com/blog/elektrik-saati-izleme/",
+        "keywords": ["elektrik saati izleme", "çok tarife", "pik saat tüketimi", "gündüz gece tarife", "elektrik tarife optimizasyonu"]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://enerji-izleme.com/"},
+          {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://enerji-izleme.com/blog/"},
+          {"@type": "ListItem", "position": 3, "name": "Elektrik Saati İzleme", "item": "https://enerji-izleme.com/blog/elektrik-saati-izleme/"}
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Türkiye'de elektrik tarifeleri kaç zaman dilimine bölünmüştür?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Türkiye'de EPDK düzenlemesine göre endüstriyel aboneler için elektrik tarifesi genellikle Puant (pik), Örgün (gündüz) ve Gece (gece) olmak üzere 3 zaman dilimine bölünmüştür. Puant saatlerindeki kWh fiyatı gece saatlerine kıyasla 2-3 kat daha yüksek olabilir. Bu nedenle yük kayması stratejileri önemli tasarruf potansiyeli içerir."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Elektrik saati izleme ile ne kadar tasarruf sağlanabilir?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Puant saatlerinde çalışan yüklerin bir bölümü gece saatlerine kaydırılabiliyorsa %10-20 fatura tasarrufu mümkündür. Özellikle yüksek güçlü kompresörler, soğutma sistemleri ve şarj istasyonları zamanlama optimizasyonundan en çok yararlanan ekipmanlardır."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <nav class="navbar static-nav" id="navbar">
+    <div class="nav-inner">
+      <a href="/" class="brand" aria-label="EnerjiIzleme Ana Sayfa">
+        <div class="brand-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" fill="url(#bNavES)"/><defs><linearGradient id="bNavES" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#00c8ff"/><stop offset="100%" stop-color="#00ff88"/></linearGradient></defs></svg></div>
+        <span class="brand-text">Enerji<span class="brand-accent">İzleme</span></span>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Menüyü aç/kapat"><span></span><span></span><span></span></button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="/">Ana Sayfa</a></li>
+        <li><a href="../../urunler/">Ürünler</a></li>
+        <li><a href="../../ozellikler/">Özellikler</a></li>
+        <li><a href="../../nasil-calisir/">Nasıl Çalışır</a></li>
+        <li><a href="../../sss/">SSS</a></li>
+        <li><a href="../" class="active">Blog</a></li>
+        <li><a href="../../iletisim/">İletişim</a></li>
+        <li><a href="https://m2m.enerji-izleme.com/" class="btn-nav">Giriş Yap</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div style="padding-top:80px;background:linear-gradient(180deg,rgba(0,200,255,0.03) 0%,transparent 100%);border-bottom:1px solid var(--border);">
+    <div class="container" style="padding-top:40px;padding-bottom:40px;">
+      <nav aria-label="Breadcrumb">
+        <ol class="breadcrumb">
+          <li><a href="/">Ana Sayfa</a></li>
+          <li class="breadcrumb-sep" aria-hidden="true">/</li>
+          <li><a href="../">Blog</a></li>
+          <li class="breadcrumb-sep" aria-hidden="true">/</li>
+          <li class="breadcrumb-current" aria-current="page">Elektrik Saati İzleme</li>
+        </ol>
+      </nav>
+      <span class="blog-cat orange" style="display:inline-flex;margin-bottom:16px;">Maliyet Yönetimi</span>
+      <h1 style="font-family:var(--ff-head);font-size:clamp(26px,4vw,46px);font-weight:900;line-height:1.15;letter-spacing:-0.8px;margin-bottom:20px;max-width:800px;">Elektrik Saati İzleme: Çok Tarifeli Sayaçları Akıllıca Yönetin [2025]</h1>
+      <div class="article-meta">
+        <div class="article-meta-author">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="7" r="4" stroke="currentColor" stroke-width="2"/></svg>
+          EnerjiIzleme Teknik Ekibi
+        </div>
+        <span class="article-meta-sep">·</span>
+        <time datetime="2025-12-05">5 Aralık 2025</time>
+        <span class="article-meta-sep">·</span>
+        <span>5 dakika okuma</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="article-layout">
+      <article class="article-body">
+        <div class="article-content">
+
+          <h2 id="tanim">Elektrik Saati (Çok Tarife) Nedir?</h2>
+          <p>Elektrik saati, günün farklı zaman dilimlerine göre farklı birim fiyat uygulayan elektrik ölçüm ve faturalandırma sistemidir. Türkiye'de endüstriyel abonenler için uygulanan çok zaman dilimli tarife; enerji şebekesinin en yoğun kullanıldığı saatlerde (puant/pik) yüksek, en az kullanıldığı saatlerde (gece) düşük fiyat uygular. Bu fark, bilinçli yük yönetimi yapan işletmeler için ciddi bir tasarruf fırsatı yaratır.</p>
+
+          <div class="article-info-box">
+            <p><strong>Önemli Not:</strong> Türkiye'de puant saatleri genellikle sabah 06:00-22:00 arası, gece saatleri 22:00-06:00 arası olarak belirlenir. Puant kWh fiyatı gece fiyatının yaklaşık 2.5 katı olabilir. Bu farkı bilen ve buna göre planlama yapan işletmeler yılda on binlerce TL tasarruf sağlayabilir.</p>
+          </div>
+
+          <h2 id="ne-izlenir">Tarife Bazlı İzleme ile Neler Görülebilir?</h2>
+          <p>EnerjiIzleme platformu, tarife zaman dilimlerini sisteme tanımlamanızı ve tüm tüketim verilerini bu dilimler bazında ayırmanızı sağlar:</p>
+          <ul>
+            <li><strong>Puant/örgün/gece kWh tüketimi:</strong> Her tarife dönemi için ayrı ayrı tüketim miktarı ve maliyeti</li>
+            <li><strong>Tarife dağılım grafiği:</strong> Toplam tüketimin hangi tarife diliminde gerçekleştiğini gösteren pasta/çubuk grafikler</li>
+            <li><strong>Saatlik yük profili:</strong> Günün hangi saatlerinde hangi güçte çekim yapıldığı</li>
+            <li><strong>Tarife geçiş bildirimleri:</strong> Tarife değişimi yaklaşırken ilgili operatöre otomatik uyarı</li>
+            <li><strong>Maliyet simülasyonu:</strong> Mevcut tüketim profiliyle farklı yük kayması senaryolarının fatura etkisi</li>
+          </ul>
+
+          <h2 id="optimizasyon">Pik Saat Tüketim Optimizasyonu</h2>
+          <p>Tarife bazlı verileri elde ettikten sonra optimizasyon stratejileri uygulanabilir:</p>
+          <ul>
+            <li><strong>Yük kayması:</strong> Esnekliği olan üretim süreçleri, kompresör şarjı veya soğutma sistemleri gece saatlerine alınır.</li>
+            <li><strong>Yoğunlaştırılmış üretim:</strong> Puant saatlerindeki yük azaltılır, boş kapasite gece saatlerine aktarılır.</li>
+            <li><strong>Şarj zamanlaması:</strong> Forklift ve araç bataryaları gece saatlerinde şarj edilir.</li>
+            <li><strong>Alarm tabanlı müdahale:</strong> Puant saatlerine girildiğinde sistem, operatörü yüksek güç çekimi konusunda uyarır.</li>
+          </ul>
+
+          <h3 id="bildirim">Otomatik Tarife Geçişi Bildirimi</h3>
+          <p>Platform, tarife zaman dilimlerini bilir ve dilim değişimi yaklaşırken (örn. 15 dakika önce) otomatik bildirim gönderebilir. Böylece operatör puant saatine girmeden önce yüksek güçlü ekipmanları kapatma veya erteleme kararı alabilir.</p>
+
+          <h2 id="sss">Sık Sorulan Sorular</h2>
+          <div class="faq-list" style="margin-top:0;">
+            <details class="faq-item">
+              <summary class="faq-question">Türkiye'de elektrik tarifeleri kaç zaman dilimine bölünmüştür?<span class="faq-toggle">+</span></summary>
+              <div class="faq-answer">Türkiye'de EPDK düzenlemesine göre endüstriyel aboneler için elektrik tarifesi genellikle Puant (pik), Örgün (gündüz) ve Gece (gece) olmak üzere 3 zaman dilimine bölünmüştür. Puant saatlerindeki kWh fiyatı gece saatlerine kıyasla 2-3 kat daha yüksek olabilir.</div>
+            </details>
+            <details class="faq-item">
+              <summary class="faq-question">Elektrik saati izleme ile ne kadar tasarruf sağlanabilir?<span class="faq-toggle">+</span></summary>
+              <div class="faq-answer">Puant saatlerinde çalışan yüklerin bir bölümü gece saatlerine kaydırılabiliyorsa %10-20 fatura tasarrufu mümkündür. Özellikle yüksek güçlü kompresörler, soğutma sistemleri ve şarj istasyonları zamanlama optimizasyonundan en çok yararlanan ekipmanlardır.</div>
+            </details>
+          </div>
+
+          <h2 id="sonuc">Sonuç</h2>
+          <p>Elektrik saati izleme, özellikle vardiyalı veya esnek çalışma saatlerine sahip üretim tesisleri için düşük yatırımla yüksek tasarruf potansiyeli sunar. Tarife bazlı tüketim verilerini görmek, hangi ekipmanların hangi saatte çalıştığını anlamanın ve fatura optimizasyonunun ilk adımıdır. <a href="../../iletisim/">Uzmanlarımızla iletişime geçin</a>, tesisinize özel tarife analizi yapalım.</p>
+
+        </div>
+
+        <div style="border-top:1px solid var(--border);padding-top:32px;margin-top:40px;">
+          <p style="font-size:13px;color:var(--text-3);margin-bottom:16px;">Bu makale ilginizi çektiyse şunlar da ilginizi çekebilir:</p>
+          <div class="related-grid">
+            <a href="../enerji-metre-izleme/" class="blog-card" style="text-decoration:none;">
+              <div class="blog-card-top">
+                <span class="blog-cat green">Teknik Rehber</span>
+                <h3>Enerji Metre İzleme: Çok Noktalı Sayaç Verilerini Tek Platformda Takip</h3>
+                <p>Enerji sayaçlarını entegre ederek anlık kWh ve fatura doğrulama.</p>
+              </div>
+              <div class="blog-card-meta"><span>2 Aralık 2025</span><span class="blog-meta-sep">·</span><span>5 dk</span></div>
+            </a>
+            <a href="../enerji-tasarrufu-yontemleri/" class="blog-card" style="text-decoration:none;">
+              <div class="blog-card-top">
+                <span class="blog-cat orange">Tasarruf İpuçları</span>
+                <h3>Endüstriyel Enerji Tasarrufu: 10 Kanıtlanmış Yöntem</h3>
+                <p>Pik güç yönetiminden reaktif güç optimizasyonuna kadar 10 pratik yöntem.</p>
+              </div>
+              <div class="blog-card-meta"><span>5 Kasım 2025</span><span class="blog-meta-sep">·</span><span>7 dk</span></div>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <aside class="detail-sidebar">
+        <nav class="article-toc" aria-label="İçindekiler">
+          <h4>İçindekiler</h4>
+          <ul class="toc-list">
+            <li><a href="#tanim">Elektrik Saati Nedir?</a></li>
+            <li><a href="#ne-izlenir">Tarife Bazlı İzleme</a></li>
+            <li><a href="#optimizasyon">Pik Saat Optimizasyonu</a></li>
+            <li><a href="#bildirim">Tarife Geçişi Bildirimi</a></li>
+            <li><a href="#sss">Sık Sorulan Sorular</a></li>
+            <li><a href="#sonuc">Sonuç</a></li>
+          </ul>
+        </nav>
+        <div class="detail-cta-card" style="margin-top:0;">
+          <h3>Ücretsiz Tarife Analizi</h3>
+          <p>Tesisinize özel tarife optimizasyon potansiyelini hesaplayalım.</p>
+          <a href="../../iletisim/" class="btn-primary" style="width:100%;justify-content:center;margin-top:4px;">İletişime Geçin</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a href="/" class="brand footer-brand" aria-label="Ana Sayfa">
+            <div class="brand-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" fill="url(#footerES)"/><defs><linearGradient id="footerES" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#00c8ff"/><stop offset="100%" stop-color="#00ff88"/></linearGradient></defs></svg></div>
+            <span class="brand-text">Enerji<span class="brand-accent">İzleme</span></span>
+          </a>
+          <p class="footer-tagline">Sahadan merkeze kesintisiz endüstriyel enerji yönetimi.</p>
+        </div>
+        <div class="footer-links-col">
+          <div class="footer-col">
+            <h5>Çözümler</h5>
+            <ul>
+              <li><a href="../../cozumler/enerji-izleme-modulu/">Enerji İzleme</a></li>
+              <li><a href="../../cozumler/fatura-maliyet-yonetimi/">Fatura Modülü</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h5>Blog</h5>
+            <ul>
+              <li><a href="../">Tüm Yazılar</a></li>
+              <li><a href="../enerji-metre-izleme/">Enerji Metre</a></li>
+              <li><a href="../enerji-tasarrufu-yontemleri/">Enerji Tasarrufu</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 EnerjiIzleme. Tüm hakları saklıdır.</span>
+        <div class="live-indicator-footer"><span class="live-dot-small"></span>Sistem Aktif</div>
+      </div>
+    </div>
+  </footer>
+  <script src="../../assets/script.js"></script>
+</body>
+</html>

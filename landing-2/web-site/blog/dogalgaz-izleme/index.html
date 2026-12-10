@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Doğalgaz İzleme: Uzaktan Tüketim Takibi | EnerjiIzleme</title>
+  <meta name="description" content="Doğalgaz sayacı entegrasyonu, m³ ve enerji (kWh) dönüşümü, basınç ve sıcaklık kompanzasyonu, kaçak alarmı ve karbon ayak izi hesabı. Kapsamlı doğalgaz izleme rehberi." />
+  <meta name="keywords" content="doğalgaz izleme, doğalgaz sayacı, gaz tüketimi takip, kaçak alarmı, doğalgaz enerji yönetimi" />
+  <link rel="canonical" href="https://enerji-izleme.com/blog/dogalgaz-izleme/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Doğalgaz İzleme: Tüketim Verilerini Uzaktan Takip Edin [2025]" />
+  <meta property="og:description" content="Doğalgaz sayacı entegrasyonu, kaçak alarmı ve karbon ayak izi hesabı rehberi." />
+  <meta property="og:url" content="https://enerji-izleme.com/blog/dogalgaz-izleme/" />
+  <meta property="og:image" content="https://enerji-izleme.com/assets/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Doğalgaz İzleme: Tüketim Verilerini Uzaktan Takip Edin [2025]" />
+  <meta name="twitter:description" content="Doğalgaz sayacı entegrasyonu, kaçak alarmı ve karbon ayak izi hesabı rehberi." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@300;400;500;600;700;800;900&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../assets/style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": "https://enerji-izleme.com/blog/dogalgaz-izleme/#article",
+        "headline": "Doğalgaz İzleme: Tüketim Verilerini Uzaktan Takip Edin [2025]",
+        "description": "Doğalgaz sayacı entegrasyonu, kaçak alarmı ve karbon ayak izi hesabı rehberi.",
+        "author": {"@type": "Organization", "name": "EnerjiIzleme Teknik Ekibi"},
+        "publisher": {"@type": "Organization", "name": "EnerjiIzleme", "url": "https://enerji-izleme.com"},
+        "datePublished": "2025-12-07",
+        "dateModified": "2025-12-07",
+        "mainEntityOfPage": "https://enerji-izleme.com/blog/dogalgaz-izleme/",
+        "keywords": ["doğalgaz izleme", "doğalgaz sayacı", "gaz tüketimi", "kaçak alarmı", "karbon emisyonu doğalgaz"]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://enerji-izleme.com/"},
+          {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://enerji-izleme.com/blog/"},
+          {"@type": "ListItem", "position": 3, "name": "Doğalgaz İzleme", "item": "https://enerji-izleme.com/blog/dogalgaz-izleme/"}
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Doğalgaz tüketimi kWh'e nasıl çevrilir?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Doğalgazın enerji içeriği (ısıl değeri) m³ başına yaklaşık 9-11 kWh arasında değişir. Türkiye'de dağıtım şirketleri standart düzeltme faktörü ve ısıl değer katsayısı kullanarak m³'ten kWh'e dönüşüm yapar. EnerjiIzleme platformu bu dönüşümü otomatik olarak hesaplayarak karbon ayak izi raporlaması için tutarlı birim sağlar."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Doğalgaz kaçak alarmı nasıl çalışır?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Doğalgaz kaçak alarmı iki katmanlı çalışır: birincisi, tesiste hiçbir proses çalışmazken (gece/hafta sonu) gaz akışı tespit edilmesi; ikincisi, bölgesel gaz dedektörlerinin ppm eşiğini aşması. EnerjiIzleme, sayaç bazlı anomali tespiti yaparken dış kaçak dedektör sistemleriyle de entegre olabilir."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <nav class="navbar static-nav" id="navbar">
+    <div class="nav-inner">
+      <a href="/" class="brand" aria-label="EnerjiIzleme Ana Sayfa">
+        <div class="brand-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" fill="url(#bNavDG)"/><defs><linearGradient id="bNavDG" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#00c8ff"/><stop offset="100%" stop-color="#00ff88"/></linearGradient></defs></svg></div>
+        <span class="brand-text">Enerji<span class="brand-accent">İzleme</span></span>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Menüyü aç/kapat"><span></span><span></span><span></span></button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="/">Ana Sayfa</a></li>
+        <li><a href="../../urunler/">Ürünler</a></li>
+        <li><a href="../../ozellikler/">Özellikler</a></li>
+        <li><a href="../../nasil-calisir/">Nasıl Çalışır</a></li>
+        <li><a href="../../sss/">SSS</a></li>
+        <li><a href="../" class="active">Blog</a></li>
+        <li><a href="../../iletisim/">İletişim</a></li>
+        <li><a href="https://m2m.enerji-izleme.com/" class="btn-nav">Giriş Yap</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div style="padding-top:80px;background:linear-gradient(180deg,rgba(0,200,255,0.03) 0%,transparent 100%);border-bottom:1px solid var(--border);">
+    <div class="container" style="padding-top:40px;padding-bottom:40px;">
+      <nav aria-label="Breadcrumb">
+        <ol class="breadcrumb">
+          <li><a href="/">Ana Sayfa</a></li>
+          <li class="breadcrumb-sep" aria-hidden="true">/</li>
+          <li><a href="../">Blog</a></li>
+          <li class="breadcrumb-sep" aria-hidden="true">/</li>
+          <li class="breadcrumb-current" aria-current="page">Doğalgaz İzleme</li>
+        </ol>
+      </nav>
+      <span class="blog-cat" style="display:inline-flex;margin-bottom:16px;background:rgba(0,100,255,0.12);color:#4da6ff;">Kaynak Yönetimi</span>
+      <h1 style="font-family:var(--ff-head);font-size:clamp(26px,4vw,46px);font-weight:900;line-height:1.15;letter-spacing:-0.8px;margin-bottom:20px;max-width:800px;">Doğalgaz İzleme: Tüketim Verilerini Uzaktan Takip Edin [2025]</h1>
+      <div class="article-meta">
+        <div class="article-meta-author">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="7" r="4" stroke="currentColor" stroke-width="2"/></svg>
+          EnerjiIzleme Teknik Ekibi
+        </div>
+        <span class="article-meta-sep">·</span>
+        <time datetime="2025-12-07">7 Aralık 2025</time>
+        <span class="article-meta-sep">·</span>
+        <span>6 dakika okuma</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="article-layout">
+      <article class="article-body">
+        <div class="article-content">
+
+          <h2 id="tanim">Doğalgaz İzleme Neden Önemlidir?</h2>
+          <p>Doğalgaz, üretim tesislerinde ısıtma, buhar üretimi, proses ısısı ve jeneratör yakıtı olarak yoğun biçimde kullanılır. Elektrik tüketimiyle kıyaslandığında doğalgaz ölçümü genellikle daha az granüler yapıdadır; birçok tesiste yalnızca aylık fatura okuma yapılır. Oysa anlık veya saatlik gaz tüketimi verisine sahip olmak, hem maliyet optimizasyonu hem de güvenlik açısından kritik avantajlar sağlar.</p>
+
+          <div class="article-info-box">
+            <p><strong>Önemli Not:</strong> Doğalgaz, CO₂ eşdeğeri emisyonu açısından elektrikten sonra en önemli Kapsam 1 (Scope 1) emisyon kaynağıdır. Karbon ayak izi raporlaması için doğru gaz tüketim verisi zorunludur. İzleme sistemi bu veriyi otomatik olarak üretir ve raporlar.</p>
+          </div>
+
+          <h2 id="entegrasyon">Doğalgaz Sayacı Entegrasyonu</h2>
+          <p>Doğalgaz sayaçları platforma üç yöntemle bağlanır:</p>
+          <ul>
+            <li><strong>Pulse çıkışlı sayaçlar:</strong> Her m³ geçişinde elektrik sinyali üretir. Gateway ile kolayca entegre edilir.</li>
+            <li><strong>Modbus RTU/TCP sayaçlar:</strong> Anlık debi, basınç, sıcaklık ve kümülatif tüketim değerlerini dijital olarak iletir.</li>
+            <li><strong>Ultrasonic veya turbine ölçüm cihazları:</strong> Yüksek hassasiyetli endüstriyel sayaçlar Modbus ile entegre edilebilir.</li>
+          </ul>
+
+          <h2 id="kompanzasyon">Basınç ve Sıcaklık Kompanzasyonu</h2>
+          <p>Ham doğalgaz ölçümü hacimsel yapıdadır (m³); ancak gazın enerji içeriği basınç ve sıcaklığa bağlı olarak değişir. Doğru enerji hesabı için basınç (bar) ve sıcaklık (°C) ölçümleriyle kompanze edilmiş hacimsel debi kullanılmalıdır. Sanayi standardı PTZ (basınç-sıcaklık-sıkıştırılabilirlik) dönüşümcüleri bu işlemi otomatik yapar ve platforma aktarır.</p>
+
+          <h2 id="ne-izlenir">İzlenebilen Parametreler ve Alarmlar</h2>
+          <p>Doğalgaz izleme sisteminde takip edilen başlıca veriler:</p>
+          <ul>
+            <li>Anlık debi (m³/saat veya Nm³/saat)</li>
+            <li>Kompanze edilmiş kümülatif tüketim</li>
+            <li>Enerji eşdeğeri (kWh veya MWh)</li>
+            <li>Basınç ve sıcaklık değerleri</li>
+            <li>Gece minimum debi (kaçak tespiti)</li>
+            <li>Fatura dönemi kümülatif tüketim ve maliyet tahmini</li>
+          </ul>
+          <p>Kritik alarmlar: ani basınç düşüşü, gece saatlerinde beklenmedik gaz akışı, günlük tüketim eşiği aşımı.</p>
+
+          <h2 id="karbon">Karbon Ayak İzine Katkı</h2>
+          <p>Doğalgaz yakılmasından kaynaklanan CO₂ emisyonu, Kapsam 1 emisyonunun temel bileşenidir. EnerjiIzleme platformu, doğalgaz tüketimini IPCC emisyon faktörleriyle çarparak otomatik CO₂ hesabı yapar. Bu veri, <a href="../karbon-ayak-izi-takibi/">karbon ayak izi takip modülüyle</a> entegre edilerek ESG raporlarına aktarılır.</p>
+
+          <h2 id="sss">Sık Sorulan Sorular</h2>
+          <div class="faq-list" style="margin-top:0;">
+            <details class="faq-item">
+              <summary class="faq-question">Doğalgaz tüketimi kWh'e nasıl çevrilir?<span class="faq-toggle">+</span></summary>
+              <div class="faq-answer">Doğalgazın enerji içeriği (ısıl değeri) m³ başına yaklaşık 9-11 kWh arasında değişir. Türkiye'de dağıtım şirketleri standart düzeltme faktörü ve ısıl değer katsayısı kullanarak m³'ten kWh'e dönüşüm yapar. EnerjiIzleme platformu bu dönüşümü otomatik olarak hesaplayarak karbon ayak izi raporlaması için tutarlı birim sağlar.</div>
+            </details>
+            <details class="faq-item">
+              <summary class="faq-question">Doğalgaz kaçak alarmı nasıl çalışır?<span class="faq-toggle">+</span></summary>
+              <div class="faq-answer">Doğalgaz kaçak alarmı iki katmanlı çalışır: birincisi, tesiste hiçbir proses çalışmazken (gece/hafta sonu) gaz akışı tespit edilmesi; ikincisi, bölgesel gaz dedektörlerinin ppm eşiğini aşması. EnerjiIzleme, sayaç bazlı anomali tespiti yaparken dış kaçak dedektör sistemleriyle de entegre olabilir.</div>
+            </details>
+          </div>
+
+          <h2 id="sonuc">Sonuç</h2>
+          <p>Doğalgaz izleme, hem maliyet yönetimi hem de güvenlik açısından kritik bir sistemdir. Kaçak tespitinden karbon raporlamasına, fatura doğrulamadan proses optimizasyonuna geniş bir değer sunar. <a href="../../iletisim/">Uzmanlarımızla iletişime geçin</a>, mevcut doğalgaz altyapınızı platforma entegre edelim.</p>
+
+        </div>
+
+        <div style="border-top:1px solid var(--border);padding-top:32px;margin-top:40px;">
+          <p style="font-size:13px;color:var(--text-3);margin-bottom:16px;">Bu makale ilginizi çektiyse şunlar da ilginizi çekebilir:</p>
+          <div class="related-grid">
+            <a href="../su-sarfiyati-izleme/" class="blog-card" style="text-decoration:none;">
+              <div class="blog-card-top">
+                <span class="blog-cat" style="background:rgba(0,100,255,0.12);color:#4da6ff;">Kaynak Yönetimi</span>
+                <h3>Su Sarfiyatı İzleme: Endüstriyel Su Tüketimini Gerçek Zamanlı Takip</h3>
+                <p>Su sayacı entegrasyonu, kaçak tespiti ve ISO 14001 uyumluluğu rehberi.</p>
+              </div>
+              <div class="blog-card-meta"><span>6 Aralık 2025</span><span class="blog-meta-sep">·</span><span>5 dk</span></div>
+            </a>
+            <a href="../karbon-ayak-izi-takibi/" class="blog-card" style="text-decoration:none;">
+              <div class="blog-card-top">
+                <span class="blog-cat green">Sürdürülebilirlik</span>
+                <h3>Karbon Ayak İzi Takibi: Enerji Verilerinden Otomatik CO₂ Hesaplama</h3>
+                <p>ESG raporlama, ISO 14064 ve Kapsam 1/2/3 emisyon hesaplama rehberi.</p>
+              </div>
+              <div class="blog-card-meta"><span>10 Aralık 2025</span><span class="blog-meta-sep">·</span><span>7 dk</span></div>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <aside class="detail-sidebar">
+        <nav class="article-toc" aria-label="İçindekiler">
+          <h4>İçindekiler</h4>
+          <ul class="toc-list">
+            <li><a href="#tanim">Neden Önemlidir?</a></li>
+            <li><a href="#entegrasyon">Sayaç Entegrasyonu</a></li>
+            <li><a href="#kompanzasyon">Basınç/Sıcaklık Kompanzasyonu</a></li>
+            <li><a href="#ne-izlenir">İzlenen Parametreler</a></li>
+            <li><a href="#karbon">Karbon Ayak İzine Katkı</a></li>
+            <li><a href="#sss">Sık Sorulan Sorular</a></li>
+            <li><a href="#sonuc">Sonuç</a></li>
+          </ul>
+        </nav>
+        <div class="detail-cta-card" style="margin-top:0;">
+          <h3>Ücretsiz Değerlendirme</h3>
+          <p>Doğalgaz altyapınızı platforma entegre edelim.</p>
+          <a href="../../iletisim/" class="btn-primary" style="width:100%;justify-content:center;margin-top:4px;">İletişime Geçin</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a href="/" class="brand footer-brand" aria-label="Ana Sayfa">
+            <div class="brand-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" fill="url(#footerDG)"/><defs><linearGradient id="footerDG" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#00c8ff"/><stop offset="100%" stop-color="#00ff88"/></linearGradient></defs></svg></div>
+            <span class="brand-text">Enerji<span class="brand-accent">İzleme</span></span>
+          </a>
+          <p class="footer-tagline">Sahadan merkeze kesintisiz endüstriyel enerji yönetimi.</p>
+        </div>
+        <div class="footer-links-col">
+          <div class="footer-col">
+            <h5>Çözümler</h5>
+            <ul>
+              <li><a href="../../cozumler/enerji-izleme-modulu/">Enerji İzleme</a></li>
+              <li><a href="../../cozumler/fatura-maliyet-yonetimi/">Fatura Modülü</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h5>Blog</h5>
+            <ul>
+              <li><a href="../">Tüm Yazılar</a></li>
+              <li><a href="../su-sarfiyati-izleme/">Su Sarfiyatı</a></li>
+              <li><a href="../karbon-ayak-izi-takibi/">Karbon Ayak İzi</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 EnerjiIzleme. Tüm hakları saklıdır.</span>
+        <div class="live-indicator-footer"><span class="live-dot-small"></span>Sistem Aktif</div>
+      </div>
+    </div>
+  </footer>
+  <script src="../../assets/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Web Üzerinden Otomasyon: Akıllı Kontrol | EnerjiIzleme</title>
+  <meta name="description" content="Web tabanlı otomasyon ile kural motoru, zamanlayıcı bazlı açma/kapama, koşullu kontrol ve PLC entegrasyonu olmadan basit otomasyon senaryoları rehberi." />
+  <meta name="keywords" content="web üzerinden otomasyon, uzaktan otomasyon, web SCADA, bulut otomasyon, endüstriyel IoT" />
+  <link rel="canonical" href="https://enerji-izleme.com/blog/web-uzerinden-otomasyon/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Web Üzerinden Otomasyon: Sahadan Merkeze Akıllı Kontrol [2025]" />
+  <meta property="og:description" content="Kural motoru, zamanlayıcı ve koşullu kontrol ile web tabanlı otomasyon rehberi." />
+  <meta property="og:url" content="https://enerji-izleme.com/blog/web-uzerinden-otomasyon/" />
+  <meta property="og:image" content="https://enerji-izleme.com/assets/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Web Üzerinden Otomasyon: Sahadan Merkeze Akıllı Kontrol [2025]" />
+  <meta name="twitter:description" content="Kural motoru, zamanlayıcı ve koşullu kontrol ile web tabanlı otomasyon rehberi." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@300;400;500;600;700;800;900&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../assets/style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": "https://enerji-izleme.com/blog/web-uzerinden-otomasyon/#article",
+        "headline": "Web Üzerinden Otomasyon: Sahadan Merkeze Akıllı Kontrol [2025]",
+        "description": "Kural motoru, zamanlayıcı ve koşullu kontrol ile web tabanlı otomasyon rehberi.",
+        "author": {"@type": "Organization", "name": "EnerjiIzleme Teknik Ekibi"},
+        "publisher": {"@type": "Organization", "name": "EnerjiIzleme", "url": "https://enerji-izleme.com"},
+        "datePublished": "2025-12-11",
+        "dateModified": "2025-12-11",
+        "mainEntityOfPage": "https://enerji-izleme.com/blog/web-uzerinden-otomasyon/",
+        "keywords": ["web otomasyon", "kural motoru", "SCADA otomasyon", "zamanlayıcı kontrol", "endüstriyel otomasyon web"]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://enerji-izleme.com/"},
+          {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://enerji-izleme.com/blog/"},
+          {"@type": "ListItem", "position": 3, "name": "Web Üzerinden Otomasyon", "item": "https://enerji-izleme.com/blog/web-uzerinden-otomasyon/"}
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Web tabanlı otomasyon PLC'nin yerini alır mı?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tam anlamıyla değil. PLC, determinizm (kesin zamanlama) ve güvenlik sertifikasyonu gerektiren kritik güvenlik uygulamaları için tercih edilir. Web tabanlı otomasyon ise basit enerji yönetim kuralları, zamanlayıcı bazlı kontroller ve koşullu bildirimler için PLC maliyeti olmadan çalışır. İkisi birbirini tamamlar."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Kural motoru nasıl çalışır?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Kural motoru, 'Eğer [koşul] ise [eylem] yap' mantığına göre çalışır. Örneğin: 'Eğer aktif güç 500 kW'ı aşarsa ve saat 08:00-18:00 arasındaysa, kompresörü kapat ve operatöre bildirim gönder.' Kurallar web arayüzünden kod yazmadan tanımlanır ve bulut sunucusunda çalışır."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <nav class="navbar static-nav" id="navbar">
+    <div class="nav-inner">
+      <a href="/" class="brand" aria-label="EnerjiIzleme Ana Sayfa">
+        <div class="brand-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" fill="url(#bNavOT)"/><defs><linearGradient id="bNavOT" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#00c8ff"/><stop offset="100%" stop-color="#00ff88"/></linearGradient></defs></svg></div>
+        <span class="brand-text">Enerji<span class="brand-accent">İzleme</span></span>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Menüyü aç/kapat"><span></span><span></span><span></span></button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="/">Ana Sayfa</a></li>
+        <li><a href="../../urunler/">Ürünler</a></li>
+        <li><a href="../../ozellikler/">Özellikler</a></li>
+        <li><a href="../../nasil-calisir/">Nasıl Çalışır</a></li>
+        <li><a href="../../sss/">SSS</a></li>
+        <li><a href="../" class="active">Blog</a></li>
+        <li><a href="../../iletisim/">İletişim</a></li>
+        <li><a href="https://m2m.enerji-izleme.com/" class="btn-nav">Giriş Yap</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div style="padding-top:80px;background:linear-gradient(180deg,rgba(0,200,255,0.03) 0%,transparent 100%);border-bottom:1px solid var(--border);">
+    <div class="container" style="padding-top:40px;padding-bottom:40px;">
+      <nav aria-label="Breadcrumb">
+        <ol class="breadcrumb">
+          <li><a href="/">Ana Sayfa</a></li>
+          <li class="breadcrumb-sep" aria-hidden="true">/</li>
+          <li><a href="../">Blog</a></li>
+          <li class="breadcrumb-sep" aria-hidden="true">/</li>
+          <li class="breadcrumb-current" aria-current="page">Web Üzerinden Otomasyon</li>
+        </ol>
+      </nav>
+      <span class="blog-cat" style="display:inline-flex;margin-bottom:16px;background:rgba(0,100,255,0.12);color:#4da6ff;">Otomasyon</span>
+      <h1 style="font-family:var(--ff-head);font-size:clamp(26px,4vw,46px);font-weight:900;line-height:1.15;letter-spacing:-0.8px;margin-bottom:20px;max-width:800px;">Web Üzerinden Otomasyon: Sahadan Merkeze Akıllı Kontrol [2025]</h1>
+      <div class="article-meta">
+        <div class="article-meta-author">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="7" r="4" stroke="currentColor" stroke-width="2"/></svg>
+          EnerjiIzleme Teknik Ekibi
+        </div>
+        <span class="article-meta-sep">·</span>
+        <time datetime="2025-12-11">11 Aralık 2025</time>
+        <span class="article-meta-sep">·</span>
+        <span>6 dakika okuma</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="article-layout">
+      <article class="article-body">
+        <div class="article-content">
+
+          <h2 id="tanim">Web Tabanlı Otomasyon Nedir?</h2>
+          <p>Web tabanlı otomasyon, saha cihazlarına uzaktan komut gönderme ve kural bazlı otomatik eylemler gerçekleştirme yeteneğidir. Geleneksel SCADA veya PLC sistemleri fabrika içi donanım gerektirirken, modern bulut tabanlı otomasyon web tarayıcısı üzerinden herhangi bir lokasyondan çalışır.</p>
+
+          <p>EnerjiIzleme'nin otomasyon modülü, karmaşık programlama gerektirmeden "eğer/ise" mantığıyla otomasyon kuralları tanımlamanızı sağlar. Puant saatinde yük düşürme, gece saatinde cihaz kapatma veya arıza durumunda otomatik yedek devreye alma gibi senaryolar web arayüzünden birkaç adımda kurulabilir.</p>
+
+          <div class="article-info-box">
+            <p><strong>Önemli Not:</strong> Web tabanlı otomasyon, PLC'nin yerini almaz; onu tamamlar. Determinizm ve güvenlik sertifikasyonu gerektiren kritik süreçler için PLC vazgeçilmezdir. Ancak enerji yönetimi, zamanlama ve bildirim kuralları için PLC kurulum maliyeti olmadan çalışır.</p>
+          </div>
+
+          <h2 id="kural-motoru">Kural Motoru: Eğer X İse Y Yap</h2>
+          <p>Kural motoru, platformun en güçlü otomasyon bileşenidir. Her kural bir tetikleyici (trigger) ve bir eylem (action) içerir:</p>
+          <ul>
+            <li><strong>Tetikleyiciler:</strong> Ölçüm değeri eşiği aşımı, zaman dilimi, cihaz durum değişikliği, alarm aktive olması, harici API çağrısı</li>
+            <li><strong>Eylemler:</strong> Cihaza komut gönder, bildirim gönder (e-posta/SMS), başka kural tetikle, veri kaydı başlat</li>
+          </ul>
+          <p>Örnek kurallar:</p>
+          <ul>
+            <li>"Aktif güç 450 kW'ı aşarsa → kompresör grubunu 2 dakika beklet, ardından devreye al"</li>
+            <li>"Saat 22:00 olduğunda → aydınlatma kontaktörlerini kapat"</li>
+            <li>"Jeneratör devreye girdiğinde → teknik direktöre SMS gönder"</li>
+            <li>"Güç faktörü 0.95 altına düştüğünde → enerji yöneticisine e-posta gönder"</li>
+          </ul>
+
+          <h2 id="zamanlayici">Zamanlayıcı Bazlı Kontrol</h2>
+          <p>Zamanlayıcı bazlı kontrol, belirli saat veya tarih koşullarına göre otomatik komut gönderme yeteneğidir:</p>
+          <ul>
+            <li>Hafta içi/hafta sonu ayrımı desteklenir</li>
+            <li>Resmi tatil takvimi entegre edilebilir</li>
+            <li>Tarife zaman dilimleri ile senkronize çalışır</li>
+            <li>Mevsimsel programlar tanımlanabilir (kış/yaz farklı program)</li>
+          </ul>
+
+          <h2 id="senaryolar">Tipik Otomasyon Senaryoları</h2>
+          <p>Endüstriyel tesislerde en çok kullanılan web otomasyon senaryoları şunlardır:</p>
+          <ul>
+            <li><strong>Pik yük sınırlama:</strong> Tanımlanan maksimum talep (MD) değerine yaklaşıldığında düşük öncelikli yükler otomatik olarak devre dışı bırakılır.</li>
+            <li><strong>Gece enerji tasarrufu:</strong> Üretim durduğunda aydınlatma, klima ve atölyedeki yardımcı ekipmanlar otomatik olarak kapatılır.</li>
+            <li><strong>Otomatik devreye alma sıralaması:</strong> Sabah vardiyası başlangıcında ekipmanlar belirli bir sıra ve gecikmeyle devreye alınır — ani yük artışı önlenir.</li>
+            <li><strong>Yedek güç koordinasyonu:</strong> UPS veya jeneratör devreye girdiğinde düşük öncelikli yükler otomatik olarak kesilir.</li>
+          </ul>
+
+          <h2 id="sss">Sık Sorulan Sorular</h2>
+          <div class="faq-list" style="margin-top:0;">
+            <details class="faq-item">
+              <summary class="faq-question">Web tabanlı otomasyon PLC'nin yerini alır mı?<span class="faq-toggle">+</span></summary>
+              <div class="faq-answer">Tam anlamıyla değil. PLC, determinizm (kesin zamanlama) ve güvenlik sertifikasyonu gerektiren kritik güvenlik uygulamaları için tercih edilir. Web tabanlı otomasyon ise basit enerji yönetim kuralları, zamanlayıcı bazlı kontroller ve koşullu bildirimler için PLC maliyeti olmadan çalışır. İkisi birbirini tamamlar.</div>
+            </details>
+            <details class="faq-item">
+              <summary class="faq-question">Kural motoru nasıl çalışır?<span class="faq-toggle">+</span></summary>
+              <div class="faq-answer">Kural motoru, "Eğer [koşul] ise [eylem] yap" mantığına göre çalışır. Örneğin: "Eğer aktif güç 500 kW'ı aşarsa ve saat 08:00-18:00 arasındaysa, kompresörü kapat ve operatöre bildirim gönder." Kurallar web arayüzünden kod yazmadan tanımlanır ve bulut sunucusunda çalışır.</div>
+            </details>
+          </div>
+
+          <h2 id="sonuc">Sonuç</h2>
+          <p>Web tabanlı otomasyon, enerji yönetimini reaktiften proaktife dönüştürür. Veri izlemekten veri tabanlı otomatik eylem almaya geçiş, operasyonel verimliliği ve enerji tasarrufunu önemli ölçüde artırır. <a href="../../iletisim/">Uzmanlarımızla iletişime geçin</a>, tesisinize uygun otomasyon senaryolarını birlikte tasarlayalım.</p>
+
+        </div>
+
+        <div style="border-top:1px solid var(--border);padding-top:32px;margin-top:40px;">
+          <p style="font-size:13px;color:var(--text-3);margin-bottom:16px;">Bu makale ilginizi çektiyse şunlar da ilginizi çekebilir:</p>
+          <div class="related-grid">
+            <a href="../jenerator-uzaktan-komut/" class="blog-card" style="text-decoration:none;">
+              <div class="blog-card-top">
+                <span class="blog-cat orange">Uzaktan Kontrol</span>
+                <h3>Jeneratöre Uzaktan Komut Gönderme: Web Üzerinden Start/Stop Kontrolü</h3>
+                <p>Güvenli yetkilendirme, komut loglama ve ATS entegrasyonu ile jeneratör kontrolü.</p>
+              </div>
+              <div class="blog-card-meta"><span>9 Aralık 2025</span><span class="blog-meta-sep">·</span><span>6 dk</span></div>
+            </a>
+            <a href="../uzaktan-cihaz-konfigurasyonu/" class="blog-card" style="text-decoration:none;">
+              <div class="blog-card-top">
+                <span class="blog-cat green">Teknik Rehber</span>
+                <h3>Haberleşmeli Cihazları Uzaktan Konfigüre Edin</h3>
+                <p>Modbus register yazma, uzaktan parametre değiştirme ve denetim kaydı rehberi.</p>
+              </div>
+              <div class="blog-card-meta"><span>12 Aralık 2025</span><span class="blog-meta-sep">·</span><span>6 dk</span></div>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <aside class="detail-sidebar">
+        <nav class="article-toc" aria-label="İçindekiler">
+          <h4>İçindekiler</h4>
+          <ul class="toc-list">
+            <li><a href="#tanim">Web Tabanlı Otomasyon Nedir?</a></li>
+            <li><a href="#kural-motoru">Kural Motoru</a></li>
+            <li><a href="#zamanlayici">Zamanlayıcı Bazlı Kontrol</a></li>
+            <li><a href="#senaryolar">Otomasyon Senaryoları</a></li>
+            <li><a href="#sss">Sık Sorulan Sorular</a></li>
+            <li><a href="#sonuc">Sonuç</a></li>
+          </ul>
+        </nav>
+        <div class="detail-cta-card" style="margin-top:0;">
+          <h3>Ücretsiz Değerlendirme</h3>
+          <p>Tesisinize özel otomasyon senaryolarını birlikte tasarlayalım.</p>
+          <a href="../../iletisim/" class="btn-primary" style="width:100%;justify-content:center;margin-top:4px;">İletişime Geçin</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a href="/" class="brand footer-brand" aria-label="Ana Sayfa">
+            <div class="brand-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" fill="url(#footerOT)"/><defs><linearGradient id="footerOT" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#00c8ff"/><stop offset="100%" stop-color="#00ff88"/></linearGradient></defs></svg></div>
+            <span class="brand-text">Enerji<span class="brand-accent">İzleme</span></span>
+          </a>
+          <p class="footer-tagline">Sahadan merkeze kesintisiz endüstriyel enerji yönetimi.</p>
+        </div>
+        <div class="footer-links-col">
+          <div class="footer-col">
+            <h5>Çözümler</h5>
+            <ul>
+              <li><a href="../../cozumler/enerji-izleme-modulu/">Enerji İzleme</a></li>
+              <li><a href="../../cozumler/fatura-maliyet-yonetimi/">Fatura Modülü</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h5>Blog</h5>
+            <ul>
+              <li><a href="../">Tüm Yazılar</a></li>
+              <li><a href="../jenerator-uzaktan-komut/">Jeneratör Kontrolü</a></li>
+              <li><a href="../uzaktan-cihaz-konfigurasyonu/">Uzaktan Konfigürasyon</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 EnerjiIzleme. Tüm hakları saklıdır.</span>
+        <div class="live-indicator-footer"><span class="live-dot-small"></span>Sistem Aktif</div>
+      </div>
+    </div>
+  </footer>
+  <script src="../../assets/script.js"></script>
+</body>
+</html>

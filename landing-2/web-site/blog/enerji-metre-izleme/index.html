@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Enerji Metre İzleme: Çok Noktalı Sayaç Takibi | EnerjiIzleme</title>
+  <meta name="description" content="Enerji metre izleme sistemi ile Modbus/RS-485 entegrasyonu, anlık kWh okuma, tarihsel trend analizi ve fatura doğrulaması nasıl yapılır? Kapsamlı teknik rehber." />
+  <meta name="keywords" content="enerji metre izleme, enerji analizörü, güç ölçümü, harmonik analiz, enerji metre" />
+  <link rel="canonical" href="https://enerji-izleme.com/blog/enerji-metre-izleme/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Enerji Metre İzleme: Çok Noktalı Sayaç Verilerini Tek Platformda Takip" />
+  <meta property="og:description" content="Enerji sayacı izleme, Modbus entegrasyonu ve fatura doğrulama rehberi." />
+  <meta property="og:url" content="https://enerji-izleme.com/blog/enerji-metre-izleme/" />
+  <meta property="og:image" content="https://enerji-izleme.com/assets/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Enerji Metre İzleme: Çok Noktalı Sayaç Verilerini Tek Platformda Takip" />
+  <meta name="twitter:description" content="Enerji sayacı izleme, Modbus entegrasyonu ve fatura doğrulama rehberi." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@300;400;500;600;700;800;900&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../assets/style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": "https://enerji-izleme.com/blog/enerji-metre-izleme/#article",
+        "headline": "Enerji Metre İzleme: Çok Noktalı Sayaç Verilerini Tek Platformda Takip",
+        "description": "Enerji metre izleme, Modbus/RS-485 entegrasyonu ve fatura doğrulama rehberi.",
+        "author": {"@type": "Organization", "name": "EnerjiIzleme Teknik Ekibi"},
+        "publisher": {"@type": "Organization", "name": "EnerjiIzleme", "url": "https://enerji-izleme.com"},
+        "datePublished": "2025-12-02",
+        "dateModified": "2025-12-02",
+        "mainEntityOfPage": "https://enerji-izleme.com/blog/enerji-metre-izleme/",
+        "keywords": ["enerji metre izleme", "enerji sayacı", "Modbus RS-485", "kWh izleme", "fatura doğrulama"]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://enerji-izleme.com/"},
+          {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://enerji-izleme.com/blog/"},
+          {"@type": "ListItem", "position": 3, "name": "Enerji Metre İzleme", "item": "https://enerji-izleme.com/blog/enerji-metre-izleme/"}
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Tek bir gateway kaç enerji metresi yönetebilir?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "RS-485 Modbus RTU hattında teorik olarak 247 cihaza kadar bağlanılabilir; ancak pratik uygulamada hat uzunluğu ve sorgu hızına göre hat başına 32-64 metre önerilir. Birden fazla RS-485 portu olan gateway cihazları ile bu sayı kolayca artırılabilir."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Enerji metre verisi fatura itirazında kullanılabilir mi?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Zaman damgalı ve değiştirilemez formatta kaydedilen enerji metre verileri, dağıtım şirketi faturasındaki tutarsızlıkları belgeleme açısından güçlü bir referans kaynağı oluşturur. Resmi itiraz süreçleri için kalibre edilmiş ve akredite bir ölçüm cihazı gerekebilir; bu konuda teknik ekibimiz yönlendirme sağlayabilir."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <nav class="navbar static-nav" id="navbar">
+    <div class="nav-inner">
+      <a href="/" class="brand" aria-label="EnerjiIzleme Ana Sayfa">
+        <div class="brand-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" fill="url(#bNavEM)"/><defs><linearGradient id="bNavEM" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#00c8ff"/><stop offset="100%" stop-color="#00ff88"/></linearGradient></defs></svg></div>
+        <span class="brand-text">Enerji<span class="brand-accent">İzleme</span></span>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Menüyü aç/kapat"><span></span><span></span><span></span></button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="/">Ana Sayfa</a></li>
+        <li><a href="../../urunler/">Ürünler</a></li>
+        <li><a href="../../ozellikler/">Özellikler</a></li>
+        <li><a href="../../nasil-calisir/">Nasıl Çalışır</a></li>
+        <li><a href="../../sss/">SSS</a></li>
+        <li><a href="../" class="active">Blog</a></li>
+        <li><a href="../../iletisim/">İletişim</a></li>
+        <li><a href="https://m2m.enerji-izleme.com/" class="btn-nav">Giriş Yap</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div style="padding-top:80px;background:linear-gradient(180deg,rgba(0,200,255,0.03) 0%,transparent 100%);border-bottom:1px solid var(--border);">
+    <div class="container" style="padding-top:40px;padding-bottom:40px;">
+      <nav aria-label="Breadcrumb">
+        <ol class="breadcrumb">
+          <li><a href="/">Ana Sayfa</a></li>
+          <li class="breadcrumb-sep" aria-hidden="true">/</li>
+          <li><a href="../">Blog</a></li>
+          <li class="breadcrumb-sep" aria-hidden="true">/</li>
+          <li class="breadcrumb-current" aria-current="page">Enerji Metre İzleme</li>
+        </ol>
+      </nav>
+      <span class="blog-cat green" style="display:inline-flex;margin-bottom:16px;">Teknik Rehber</span>
+      <h1 style="font-family:var(--ff-head);font-size:clamp(26px,4vw,46px);font-weight:900;line-height:1.15;letter-spacing:-0.8px;margin-bottom:20px;max-width:800px;">Enerji Metre İzleme: Çok Noktalı Sayaç Verilerini Tek Platformda Takip</h1>
+      <div class="article-meta">
+        <div class="article-meta-author">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="7" r="4" stroke="currentColor" stroke-width="2"/></svg>
+          EnerjiIzleme Teknik Ekibi
+        </div>
+        <span class="article-meta-sep">·</span>
+        <time datetime="2025-12-02">2 Aralık 2025</time>
+        <span class="article-meta-sep">·</span>
+        <span>5 dakika okuma</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="article-layout">
+      <article class="article-body">
+        <div class="article-content">
+
+          <h2 id="tanim">Enerji Metre İzleme Nedir?</h2>
+          <p>Enerji metre izleme, bir veya birden fazla enerji sayacından (enerji metresi) elde edilen elektrik tüketim verilerinin otomatik olarak toplanması, depolanması ve analiz edilmesi sürecidir. Geleneksel yöntemde operatörler sayaç ekranlarını elle okurken, modern sistemlerde bu işlem Modbus, RS-485 veya Ethernet aracılığıyla dakikada bir — hatta saniyede bir — otomatik olarak gerçekleşir.</p>
+
+          <p>Çok noktalı enerji metre izleme, büyük fabrikalarda üretim hatları, makineler veya binalar bazında ayrı ayrı tüketim verisi üretmenizi sağlar. Bu granüler görünürlük, enerji israfının kaynağını tespit etmenin temel yoludur.</p>
+
+          <div class="article-info-box">
+            <p><strong>Önemli Not:</strong> Makine başına veya hat başına enerji tüketimi bilinen işletmeler, genel tüketim verisine bakan işletmelere kıyasla ortalama %12 daha fazla tasarruf potansiyeli tespit edebiliyor. Granüler veri, kör noktaları ortadan kaldırır.</p>
+          </div>
+
+          <h2 id="entegrasyon">Modbus / RS-485 Entegrasyonu</h2>
+          <p>Piyasadaki enerji metrelerinin büyük çoğunluğu RS-485 fiziksel katmanı üzerinde Modbus RTU protokolü ile haberleşir. Bu standart entegrasyon şu şekilde çalışır:</p>
+          <ul>
+            <li>Enerji metrelerinin RS-485 A/B terminalleri, gateway cihazına bağlanan tek bir daisy-chain (zincir) hat üzerinde sıralanır.</li>
+            <li>Her metreye benzersiz bir Modbus slave adresi atanır (1-247 arası).</li>
+            <li>Gateway, her metreyi sırayla sorgulayarak kWh, kVARh, voltaj, akım ve güç faktörü verilerini okur.</li>
+            <li>Veriler bulut platforma TLS şifreli bağlantı üzerinden aktarılır.</li>
+          </ul>
+          <p>Ethernet portuna sahip metrelerde Modbus TCP kullanılır; bu durumda her metre doğrudan IP adresiyle sorgulanabilir ve çok daha hızlı veri toplama hızı (sub-second) mümkün olur.</p>
+
+          <h2 id="ne-izlenir">İzlenebilen Parametreler</h2>
+          <p>EnerjiIzleme platformu, enerji metrelerinden aşağıdaki verileri okuyabilir ve görselleştirebilir:</p>
+          <ul>
+            <li>Aktif enerji (kWh) — tarife bazlı (gündüz/gece/hafta sonu)</li>
+            <li>Reaktif enerji (kVARh) — endüktif ve kapasitif</li>
+            <li>Görünür enerji (kVAh)</li>
+            <li>Anlık güç (kW, kVAR, kVA)</li>
+            <li>Faz voltajları (L1-N, L2-N, L3-N) ve hat gerilimleri</li>
+            <li>Faz akımları (I1, I2, I3) ve nötr akımı</li>
+            <li>Güç faktörü (cosφ) — toplam ve faz bazlı</li>
+            <li>Frekans ve harmonik bozulma (THD)</li>
+            <li>Maksimum talep (MD) ve aşım alarmları</li>
+          </ul>
+
+          <h3 id="trend">Tarihsel Trend Analizi</h3>
+          <p>Platform, tüm ölçüm verilerini zaman serisi veri tabanında saklar. Kullanıcı arayüzünde istenen zaman aralığını seçerek günlük, haftalık, aylık veya yıllık tüketim grafiklerini görmek mümkündür. Benzer üretim hacmine sahip iki haftanın tüketim profilini karşılaştırmak, üretim verimliliği veya ekipman bakımı ihtiyacına dair kritik ipuçları verir.</p>
+
+          <h2 id="fatura">Fatura Doğrulama</h2>
+          <p>Dağıtım şirketi faturasındaki tüketim değeri ile platformun ölçüm verisi arasında tutarsızlık olması beklenenden daha sık karşılaşılan bir durumdur. Enerji metre izleme sistemi sayesinde:</p>
+          <ul>
+            <li>Fatura dönemi kWh değerleri ile ölçüm verileri otomatik olarak karşılaştırılır.</li>
+            <li>Tarife zaman dilimleri (gündüz/gece) doğruluk kontrolüne tabi tutulabilir.</li>
+            <li>Olası fatura hataları fatura dönemi bitmeden tespit edilir.</li>
+          </ul>
+
+          <h2 id="sss">Sık Sorulan Sorular</h2>
+          <div class="faq-list" style="margin-top:0;">
+            <details class="faq-item">
+              <summary class="faq-question">Tek bir gateway kaç enerji metresi yönetebilir?<span class="faq-toggle">+</span></summary>
+              <div class="faq-answer">RS-485 Modbus RTU hattında teorik olarak 247 cihaza kadar bağlanılabilir; ancak pratik uygulamada hat uzunluğu ve sorgu hızına göre hat başına 32-64 metre önerilir. Birden fazla RS-485 portu olan gateway cihazları ile bu sayı kolayca artırılabilir.</div>
+            </details>
+            <details class="faq-item">
+              <summary class="faq-question">Enerji metre verisi fatura itirazında kullanılabilir mi?<span class="faq-toggle">+</span></summary>
+              <div class="faq-answer">Zaman damgalı ve değiştirilemez formatta kaydedilen enerji metre verileri, dağıtım şirketi faturasındaki tutarsızlıkları belgeleme açısından güçlü bir referans kaynağı oluşturur. Resmi itiraz süreçleri için kalibre edilmiş ve akredite bir ölçüm cihazı gerekebilir.</div>
+            </details>
+          </div>
+
+          <h2 id="sonuc">Sonuç</h2>
+          <p>Enerji metre izleme, enerji yönetiminin temel taşıdır. Hangi makinenin, hangi saatte, ne kadar enerji tükettiğini bilmeden optimize etmek mümkün değildir. <a href="../../iletisim/">Teknik ekibimizle iletişime geçin</a>, mevcut sayaçlarınızın sisteme nasıl dahil edileceğini birlikte değerlendirelim.</p>
+
+        </div>
+
+        <div style="border-top:1px solid var(--border);padding-top:32px;margin-top:40px;">
+          <p style="font-size:13px;color:var(--text-3);margin-bottom:16px;">Bu makale ilginizi çektiyse şunlar da ilginizi çekebilir:</p>
+          <div class="related-grid">
+            <a href="../reaktif-role-izleme/" class="blog-card" style="text-decoration:none;">
+              <div class="blog-card-top">
+                <span class="blog-cat green">Teknik Rehber</span>
+                <h3>Reaktif Röle İzleme: Güç Faktörünü Uzaktan Yönetin</h3>
+                <p>Reaktif güç cezasını önlemek ve güç faktörünü optimize etmek için uzaktan röle izleme.</p>
+              </div>
+              <div class="blog-card-meta"><span>1 Aralık 2025</span><span class="blog-meta-sep">·</span><span>6 dk</span></div>
+            </a>
+            <a href="../enerji-analizoru-nedir/" class="blog-card" style="text-decoration:none;">
+              <div class="blog-card-top">
+                <span class="blog-cat green">Teknik Rehber</span>
+                <h3>Enerji Analizörü Nedir, Nasıl Çalışır?</h3>
+                <p>Enerji analizörlerinin teknik detayları ve doğru seçim kriterleri.</p>
+              </div>
+              <div class="blog-card-meta"><span>28 Kasım 2025</span><span class="blog-meta-sep">·</span><span>6 dk</span></div>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <aside class="detail-sidebar">
+        <nav class="article-toc" aria-label="İçindekiler">
+          <h4>İçindekiler</h4>
+          <ul class="toc-list">
+            <li><a href="#tanim">Enerji Metre İzleme Nedir?</a></li>
+            <li><a href="#entegrasyon">Modbus / RS-485 Entegrasyonu</a></li>
+            <li><a href="#ne-izlenir">İzlenebilen Parametreler</a></li>
+            <li><a href="#trend">Tarihsel Trend Analizi</a></li>
+            <li><a href="#fatura">Fatura Doğrulama</a></li>
+            <li><a href="#sss">Sık Sorulan Sorular</a></li>
+            <li><a href="#sonuc">Sonuç</a></li>
+          </ul>
+        </nav>
+        <div class="detail-cta-card" style="margin-top:0;">
+          <h3>Ücretsiz Değerlendirme</h3>
+          <p>Mevcut sayaçlarınızı sisteme entegre etme potansiyelini değerlendirelim.</p>
+          <a href="../../iletisim/" class="btn-primary" style="width:100%;justify-content:center;margin-top:4px;">İletişime Geçin</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a href="/" class="brand footer-brand" aria-label="Ana Sayfa">
+            <div class="brand-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" fill="url(#footerEM)"/><defs><linearGradient id="footerEM" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#00c8ff"/><stop offset="100%" stop-color="#00ff88"/></linearGradient></defs></svg></div>
+            <span class="brand-text">Enerji<span class="brand-accent">İzleme</span></span>
+          </a>
+          <p class="footer-tagline">Sahadan merkeze kesintisiz endüstriyel enerji yönetimi.</p>
+        </div>
+        <div class="footer-links-col">
+          <div class="footer-col">
+            <h5>Çözümler</h5>
+            <ul>
+              <li><a href="../../cozumler/enerji-izleme-modulu/">Enerji İzleme</a></li>
+              <li><a href="../../cozumler/fatura-maliyet-yonetimi/">Fatura Modülü</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h5>Blog</h5>
+            <ul>
+              <li><a href="../">Tüm Yazılar</a></li>
+              <li><a href="../reaktif-role-izleme/">Reaktif Röle</a></li>
+              <li><a href="../enerji-analizoru-nedir/">Enerji Analizörü</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 EnerjiIzleme. Tüm hakları saklıdır.</span>
+        <div class="live-indicator-footer"><span class="live-dot-small"></span>Sistem Aktif</div>
+      </div>
+    </div>
+  </footer>
+  <script src="../../assets/script.js"></script>
+</body>
+</html>
