@@ -91,6 +91,27 @@
               "@type": "Answer",
               "text": "Enerji analizörleri, reaktif güç kontrol röleleri, jeneratörler, UPS cihazları, rektifiyerler ve su sayaçları dahil endüstriyel haberleşme altyapısına sahip tüm cihazlarla uyumludur."
             }
+          },{
+            "@type": "Question",
+            "name": "Hangi endüstriyel protokolleri destekliyorsunuz?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "EnerjiIzleme platformu Modbus RTU, Modbus TCP/IP, BACnet IP ve SNMP protokollerini destekler. Piyasadaki enerji analizörlerinin büyük çoğunluğu Modbus protokolüyle çalışır. Desteklenmeyen protokoller için özel adaptör geliştirme desteği sağlıyoruz."
+            }
+          },{
+            "@type": "Question",
+            "name": "Birden fazla tesisin enerji tüketimini tek platformdan takip edebilir miyim?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Evet. EnerjiIzleme çok kiracılı mimarisiyle tasarlanmıştır. Firma, bölge ve lokasyon hiyerarşisi sayesinde yüzlerce farklı saha, fabrika veya şubeyi tek yönetim panelinden izleyebilir, karşılaştırabilirsiniz."
+            }
+          },{
+            "@type": "Question",
+            "name": "Enerji izleme sistemi yatırımı ne zaman geri döner?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Genel kural olarak müşterilerimiz yatırımlarını 6-18 ayda geri kazanmaktadır. Reaktif güç cezası optimizasyonu ve yanlış fatura tespiti gibi hızlı kazanımlar geri dönüş süresini önemli ölçüde kısaltır."
+            }
           }
         ]
       }
@@ -272,8 +293,8 @@
     <div class="container">
       <div class="section-header" data-reveal>
         <div class="section-tag">Uçtan Uca Veri Akışı</div>
-        <h2 class="section-title">Sahadan Yönetim Merkezine<br /><span class="gradient-text">Kesintisiz Akış</span></h2>
-        <p class="section-desc">Saha cihazlarınızdan toplanan veriler, güvenli şifreleme katmanından geçerek gerçek zamanlı yönetim panelinize ulaşır — hiçbir veri asla kaybolmaz.</p>
+        <h2 class="section-title">Saha Cihazlarından Buluta:<br /><span class="gradient-text">Enerji Verisi Nasıl Toplanır?</span></h2>
+        <p class="section-desc">Enerji analizörleri, jeneratörler ve UPS cihazlarından toplanan ham veriler; yerel IoT gateway üzerinden şifreli protokollerle buluta aktarılır ve yönetim merkezinizde gerçek zamanlı görselleştirilir. Hiçbir veri kaybolmaz, hiçbir ölçüm atlanmaz.</p>
       </div>
       <div class="flow-track" data-reveal data-delay="100">
         <div class="flow-step">
@@ -320,7 +341,7 @@
         <div class="offline-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M1 1l22 22M16.72 11.06A10.94 10.94 0 0119 12.55M5 12.55a10.94 10.94 0 015.17-2.39M10.71 5.05A16 16 0 0122.56 9M1.42 9a15.91 15.91 0 014.7-2.88M8.53 16.11a6 6 0 016.95 0M12 20h.01" stroke="#ff7b35" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
         <div class="offline-content">
           <strong>Çevrimdışı Veri Koruması — Sıfır Veri Kaybı</strong>
-          <span>Ağ bağlantısı kesildiğinde veriler yerel tamponda güvenle saklanır. Bağlantı yeniden kurulduğunda sistem otomatik olarak senkronize olur ve geçmiş tüm verileri eksiksiz geri yükler.</span>
+          <span>İnternet veya GSM bağlantısı kesildiğinde enerji ölçüm verileri yerel tamponda güvenle saklanır. Bağlantı yeniden kurulduğunda sistem otomatik senkronize olur — geçmiş tüm ölçümler eksiksiz geri yüklenir. Uzak saha lokasyonları ve zayıf sinyal bölgeleri için kritik güvence.</span>
         </div>
         <div class="offline-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 12l2 2 4-4" stroke="#00ff88" stroke-width="2.5" stroke-linecap="round"/></svg>Otomatik Senkronizasyon</div>
       </div>
@@ -328,12 +349,12 @@
   </section>
 
   <!-- MODULES -->
-  <section class="modules-section" id="features">
+  <section class="modules-section" id="modules">
     <div class="container">
       <div class="section-header" data-reveal>
-        <div class="section-tag">Öne Çıkan Modüller</div>
-        <h2 class="section-title">İşletmenizi Dönüştüren<br /><span class="gradient-text">Güçlü Modüller</span></h2>
-        <p class="section-desc">Enerji maliyetlerinizi minimize edin, operasyonel verimliliğinizi maksimize edin. <a href="cozumler/" style="color:var(--cyan)">Tüm çözümleri inceleyin →</a></p>
+        <div class="section-tag">Platform Modülleri</div>
+        <h2 class="section-title">Endüstriyel Enerji İzleme ve<br /><span class="gradient-text">Maliyet Yönetimi Modülleri</span></h2>
+        <p class="section-desc">Tesisinizin enerji tüketimini anlık izleyin, fatura maliyetlerini otomatik hesaplayın ve operasyonel kararlarınızı veriye dayalı alın. <a href="cozumler/" style="color:var(--cyan)">Tüm çözümleri inceleyin →</a></p>
       </div>
       <div class="modules-spotlight">
         <div class="module-card featured-module" data-reveal>
@@ -382,23 +403,23 @@
       <div class="features-grid">
         <div class="feat-card" data-reveal>
           <div class="feat-icon cyan-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-          <h4>Akıllı Alarm Yönetimi</h4>
-          <p>Kritik eşik aşımlarında anlık bildirim. SMS, e-posta ve uygulama üzerinden gerçek zamanlı uyarılar.</p>
+          <h4>Akıllı Alarm ve Bildirim Sistemi</h4>
+          <p>Voltaj dalgalanması, aşırı yük, güç faktörü düşüklüğü gibi kritik durumlarda SMS, e-posta ve uygulama üzerinden anlık bildirim. Özelleştirilebilir eşik değerleri.</p>
         </div>
         <div class="feat-card" data-reveal data-delay="100">
           <div class="feat-icon green-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="9" cy="7" r="4" stroke="currentColor" stroke-width="1.8"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
-          <h4>Çok Kiracılı Yapı</h4>
-          <p>Firma → Bölge → Lokasyon hiyerarşisi. Her müşteri için tam veri izolasyonu ve özelleştirilmiş görünüm.</p>
+          <h4>Çok Tesisli Merkezi Yönetim</h4>
+          <p>Firma → Bölge → Lokasyon hiyerarşisiyle tüm tesislerinizi tek panelden karşılaştırın. Her müşteri için tam veri izolasyonu ve özelleştirilmiş erişim seviyeleri.</p>
         </div>
         <div class="feat-card" data-reveal data-delay="200">
           <div class="feat-icon orange-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-          <h4>Rol Tabanlı Erişim</h4>
-          <p>Hassas izin yapısı ile her kullanıcıya sadece ihtiyacı olan erişim. Tam denetim ve güvenlik kaydı.</p>
+          <h4>Rol Tabanlı Güvenli Erişim</h4>
+          <p>Yönetici, operatör ve izleyici rolleriyle her kullanıcıya yalnızca ihtiyacı olan yetki verilir. Tüm erişimler loglanır, denetim kaydı tutulur.</p>
         </div>
         <div class="feat-card" data-reveal data-delay="300">
           <div class="feat-icon blue-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-          <h4>Yüksek Hacimli Veri</h4>
-          <p>Milyonlarca ölçüm noktasını yavaşlama olmadan işleyin. Otomatik arşivleme ve temizleme politikaları.</p>
+          <h4>Yüksek Hacimli Veri İşleme</h4>
+          <p>500+ eş zamanlı cihazdan gelen milyonlarca ölçüm noktasını yavaşlama olmadan işleyin. Otomatik veri arşivleme ve uzun dönem trend analizi.</p>
         </div>
       </div>
     </div>
@@ -408,9 +429,9 @@
   <section class="devices-section" id="devices">
     <div class="container">
       <div class="section-header" data-reveal>
-        <div class="section-tag">Desteklenen Cihazlar</div>
-        <h2 class="section-title">Endüstriyel Haberleşme Altyapısına Sahip<br /><span class="gradient-text">Her Cihaz Uyumlu</span></h2>
-        <p class="section-desc">Gelişmiş endüstriyel haberleşme desteği sayesinde uyumlu tüm cihazlar çok kısa sürede sisteme sorunsuz dahil edilir.</p>
+        <div class="section-tag">Cihaz Uyumluluğu</div>
+        <h2 class="section-title">Modbus, BACnet ve SNMP Destekli<br /><span class="gradient-text">Endüstriyel Cihazlar</span></h2>
+        <p class="section-desc">Mevcut altyapınızdaki enerji analizörleri, reaktif güç kontrol röleleri, jeneratörler ve diğer endüstriyel cihazlar Modbus RTU/TCP, BACnet ve SNMP protokolleri üzerinden saatler içinde sisteme entegre edilir.</p>
       </div>
       <div class="devices-grid" data-reveal data-delay="100">
         <div class="device-card">
@@ -458,7 +479,50 @@
       </div>
       <div class="devices-footer" data-reveal data-delay="200">
         <div class="devices-footer-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" stroke="#00c8ff" stroke-width="2"/><path d="M12 8v4l3 3" stroke="#00c8ff" stroke-width="2" stroke-linecap="round"/></svg></div>
-        <p>Gelişmiş endüstriyel haberleşme altyapısına sahip cihazlarınız <strong>ortalama 2-4 saatte</strong> sisteme entegre edilir. Özel protokol ihtiyaçları için teknik ekibimiz yanınızda.</p>
+        <p>Modbus RTU, Modbus TCP, BACnet IP, SNMP ve özel endüstriyel haberleşme protokollerine sahip cihazlarınız <strong>ortalama 2-4 saatte</strong> sisteme entegre edilir. Özel protokol veya donanım ihtiyaçları için teknik ekibimiz yerinde destek sağlar.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTORS -->
+  <section class="modules-section" id="sectors">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <div class="section-tag">Sektörel Kullanım</div>
+        <h2 class="section-title">Hangi Sektörlerde<br /><span class="gradient-text">Enerji İzleme Kullanılır?</span></h2>
+        <p class="section-desc">Üretimden sağlığa, lojistikten perakendeye — enerji tüketiminin ölçülmesi ve yönetilmesi gereken her sektörde EnerjiIzleme aktif olarak kullanılmaktadır.</p>
+      </div>
+      <div class="features-grid" style="grid-template-columns:repeat(3,1fr);" data-reveal data-delay="100">
+        <div class="feat-card">
+          <div class="feat-icon cyan-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2" stroke="currentColor" stroke-width="1.8"/><line x1="12" y1="12" x2="12" y2="16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><line x1="10" y1="14" x2="14" y2="14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+          <h4>Üretim &amp; Fabrika</h4>
+          <p>Üretim hatları, kompresörler ve fırınların enerji tüketimini izleyin. Duruş süreleriyle tüketim korelasyonu kurarak verimlilik artırın, reaktif güç cezalarını ortadan kaldırın.</p>
+        </div>
+        <div class="feat-card">
+          <div class="feat-icon green-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2.69l5.66 5.66a8 8 0 11-11.31 0z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <h4>Gıda &amp; İçecek</h4>
+          <p>Soğuk zincir enerji maliyetlerini optimize edin. Kompresör, soğutma grubu ve klima santrallerinin pik tüketimini yönetin, beklenmedik duruşları önleyin.</p>
+        </div>
+        <div class="feat-card">
+          <div class="feat-icon orange-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 3l14 9-14 9V3z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <h4>Perakende &amp; AVM</h4>
+          <p>Çok şubeli yapılarda tüketim karşılaştırması yapın. Ortak alan aydınlatma ve HVAC optimizasyonu ile fatura tasarrufu sağlayın, şube bazlı maliyet raporları alın.</p>
+        </div>
+        <div class="feat-card">
+          <div class="feat-icon blue-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <h4>Lojistik &amp; Depolama</h4>
+          <p>Depo aydınlatma, forklift şarj istasyonları ve soğuk depolar dahil tüm tesislerinizin enerji tüketimini tek platformdan takip edin ve optimizasyon fırsatlarını keşfedin.</p>
+        </div>
+        <div class="feat-card">
+          <div class="feat-icon cyan-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <h4>Sağlık &amp; Hastane</h4>
+          <p>Kritik medikal ekipman güç kalitesini izleyin. UPS ve jeneratör durumunu 7/24 takip ederek hizmet sürekliliğini garantileyın, güç kesintisi riskini minimize edin.</p>
+        </div>
+        <div class="feat-card">
+          <div class="feat-icon green-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.8"/><path d="M12 8v4l3 3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+          <h4>Enerji &amp; Altyapı</h4>
+          <p>Trafo merkezleri, dağıtım panoları ve enerji üretim tesislerinin güç kalitesini, harmonik bozulmalarını ve enerji dengesizliklerini sürekli izleyin.</p>
+        </div>
       </div>
     </div>
   </section>
@@ -468,29 +532,29 @@
     <div class="container">
       <div class="section-header" data-reveal>
         <div class="section-tag">Güvenlik &amp; Bağlantı</div>
-        <h2 class="section-title">Kesintisiz Veri Akışı,<br /><span class="gradient-text">Mutlak Güvenlik</span></h2>
-        <p class="section-desc">Her koşulda çalışan, her ortamda güvenli, hiçbir veriyi kaybetmeyen bir altyapı.</p>
+        <h2 class="section-title">TLS 1.3 Şifreli Veri İletimi ve<br /><span class="gradient-text">Çok Modlu Bağlantı Altyapısı</span></h2>
+        <p class="section-desc">Saha cihazlarından buluta her adımda askeri düzeyde şifreleme. LAN, GSM ve Wi-Fi bağlantı seçenekleriyle her ortamda kesintisiz, güvenli veri akışı.</p>
       </div>
       <div class="security-grid">
         <div class="sec-card" data-reveal>
           <div class="sec-icon-wrap blue-sec"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="#00c8ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" stroke="#00c8ff" stroke-width="1.8" stroke-linecap="round"/></svg></div>
-          <h4>%100 Şifreli Veri İletimi</h4>
-          <p>Sahadan buluta giden tüm veri trafiği askeri düzeyde şifreleme protokolleriyle korunur. Hiçbir veri açık kanalda iletilmez.</p>
+          <h4>TLS 1.3 Uçtan Uca Şifreleme</h4>
+          <p>Sahadan buluta giden tüm veri trafiği TLS 1.3 protokolüyle şifrelenir. Dinleme, araya girme veya veri manipülasyonu imkânsız — endüstriyel güvenlik standartlarında koruma.</p>
         </div>
         <div class="sec-card" data-reveal data-delay="100">
           <div class="sec-icon-wrap green-sec"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z" stroke="#00ff88" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-          <h4>Çevrimdışı Veri Koruması</h4>
-          <p>İnternet bağlantısı kesilse bile veriler yerel bellekte korunur. Bağlantı yeniden kurulduğunda sistem geçmiş tüm verileri otomatik senkronize eder.</p>
+          <h4>Çevrimdışı Tampon Bellek</h4>
+          <p>İnternet veya GSM bağlantısı kesildiğinde enerji ölçüm verileri IoT gateway'in yerel belleğinde korunur. Bağlantı yenilendiğinde tüm geçmiş veriler otomatik olarak senkronize edilir — sıfır veri kaybı.</p>
         </div>
         <div class="sec-card" data-reveal data-delay="200">
           <div class="sec-icon-wrap orange-sec"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.55a11 11 0 0114.08 0" stroke="#ff7b35" stroke-width="1.8" stroke-linecap="round"/><path d="M1.42 9a16 16 0 0121.16 0" stroke="#ff7b35" stroke-width="1.8" stroke-linecap="round"/><path d="M8.53 16.11a6 6 0 016.95 0" stroke="#ff7b35" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="20" r="1.5" fill="#ff7b35"/></svg></div>
-          <h4>LAN &amp; GSM Esnekliği</h4>
-          <p>Saha cihazları kablolu yerel ağ (LAN) veya hücresel ağ (GSM modülü) üzerinden sisteme bağlanabilir. Ortama göre en uygun bağlantı yöntemi seçilir.</p>
+          <h4>LAN, GSM ve Wi-Fi Esnekliği</h4>
+          <p>Ethernet (LAN), 4G/LTE GSM modülü veya Wi-Fi üzerinden sisteme bağlanın. Her saha ortamına uygun bağlantı seçeneği; arıza durumunda otomatik yedek hat geçişi.</p>
         </div>
         <div class="sec-card" data-reveal data-delay="300">
           <div class="sec-icon-wrap cyan-sec"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="3" stroke="#06b6d4" stroke-width="1.8"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83" stroke="#06b6d4" stroke-width="1.8" stroke-linecap="round"/></svg></div>
-          <h4>7/24 Otomatik İzleme</h4>
-          <p>Platform tüm bağlı cihazları sürekli izler. Herhangi bir anomali veya bağlantı sorunu anında tespit edilerek ilgili kişiler bilgilendirilir.</p>
+          <h4>7/24 Bağlantı ve Cihaz İzleme</h4>
+          <p>Platform tüm bağlı gateway ve cihazları sürekli ping atar. Bağlantı kopması, firmware güncelleme ihtiyacı veya cihaz arızası anında tespit edilerek ilgili kişiler bilgilendirilir.</p>
         </div>
       </div>
     </div>
@@ -501,29 +565,41 @@
     <div class="container">
       <div class="section-header" data-reveal>
         <div class="section-tag">Sık Sorulan Sorular</div>
-        <h2 class="section-title">Merak Ettikleriniz<br /><span class="gradient-text">Hızlı Yanıtlar</span></h2>
-        <p class="section-desc">Enerji izleme sistemi hakkında en çok sorulan sorular ve kapsamlı yanıtları.</p>
+        <h2 class="section-title">Enerji İzleme Sistemi Hakkında<br /><span class="gradient-text">Merak Edilenler</span></h2>
+        <p class="section-desc">Endüstriyel enerji izleme, kurulum süreci ve maliyet konularında en çok sorulan sorular.</p>
       </div>
       <div class="faq-list" data-reveal data-delay="100">
         <details class="faq-item">
           <summary class="faq-question">Enerji izleme sistemi nedir ve nasıl çalışır?<span class="faq-toggle">+</span></summary>
-          <div class="faq-answer">Enerji izleme sistemi, işletmelerin elektrik tüketimini gerçek zamanlı olarak takip etmelerine olanak tanıyan bir IoT platformudur. Saha cihazlarına bağlanan sensörler ve analizörler, anlık tüketim verilerini toplar; bu veriler yerel bir gateway üzerinden şifreli protokollerle bulut sistemine aktarılır ve web tabanlı dashboard üzerinden görselleştirilir.</div>
+          <div class="faq-answer">Enerji izleme sistemi (EMS), işletmelerin elektrik, doğalgaz ve su tüketimini gerçek zamanlı olarak takip etmelerini sağlayan IoT tabanlı bir platformdur. Saha cihazlarına bağlanan enerji analizörleri anlık tüketim verilerini toplar; bu veriler yerel bir IoT gateway üzerinden TLS şifreli protokollerle bulut sistemine aktarılır ve web tabanlı yönetim panelinde görselleştirilir. Sisteme bağlı her cihaz, her ölçüm noktası ve her alarm merkezi olarak yönetilir.</div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-question">Hangi endüstriyel protokolleri destekliyorsunuz?<span class="faq-toggle">+</span></summary>
+          <div class="faq-answer">EnerjiIzleme platformu Modbus RTU, Modbus TCP/IP, BACnet IP, SNMP ve özel endüstriyel haberleşme protokollerini destekler. Piyasadaki enerji analizörleri, reaktif güç kontrol röleleri, jeneratörler, UPS cihazları ve akıllı sayaçların büyük çoğunluğu Modbus RTU veya TCP protokolüyle çalışır. Desteklenmeyen protokoller için özel adaptör geliştirme desteği sağlıyoruz.</div>
         </details>
         <details class="faq-item">
           <summary class="faq-question">Sistem kurulumu ne kadar sürer?<span class="faq-toggle">+</span></summary>
-          <div class="faq-answer">Standart endüstriyel haberleşme protokollerine (Modbus, BACnet, SNMP vb.) sahip cihazlar genellikle 2-4 saat içinde sisteme entegre edilir. Çok sayıda cihaz veya özel protokol gerektiren büyük tesisler için teknik ekibimiz yerinde destek sağlar ve kurulum birkaç güne yayılabilir.</div>
+          <div class="faq-answer">Standart Modbus veya BACnet protokolüne sahip cihazlar genellikle 2-4 saat içinde sisteme entegre edilir. IoT gateway'in saha cihazına bağlanması, temel yapılandırmanın tamamlanması ve canlı veri akışının başlaması bu süreyi kapsar. Yüzlerce cihaz veya özel protokol gerektiren büyük tesisler için teknik ekibimiz yerinde destek sağlar ve kurulum birkaç güne yayılabilir.</div>
         </details>
         <details class="faq-item">
           <summary class="faq-question">Ortalama kaç yüzde enerji tasarrufu sağlanır?<span class="faq-toggle">+</span></summary>
-          <div class="faq-answer">Müşterilerimiz ilk üç ayda ortalama %18-25 enerji maliyeti tasarrufu sağlamaktadır. Reaktif güç cezası optimizasyonu, pik güç yönetimi ve atıl ekipman tespiti gibi önlemlerle bu oran zaman içinde artmaktadır. Tasarruf miktarı sektöre, tesis büyüklüğüne ve mevcut enerji yönetim altyapısına göre değişir.</div>
+          <div class="faq-answer">Müşterilerimiz ilk üç ayda ortalama %18-25 enerji maliyeti tasarrufu sağlamaktadır. Bu tasarrufun başlıca kaynakları: reaktif güç cezalarının ortadan kaldırılması, pik güç yönetimi, gece/hafta sonu atıl ekipman tespiti ve yanlış faturalandırma düzeltmesidir. Tasarruf miktarı sektöre, tesis büyüklüğüne ve mevcut enerji altyapısına göre değişir; üretim tesislerinde bu oran daha yüksek olabilmektedir.</div>
         </details>
         <details class="faq-item">
-          <summary class="faq-question">Verilerim güvende mi, kimin verilere erişimi var?<span class="faq-toggle">+</span></summary>
-          <div class="faq-answer">Tüm veri iletimi askeri düzeyde şifreleme (TLS 1.3) ile korunur. Çok kiracılı yapı sayesinde her müşterinin verileri tamamen izole edilir; başka firmalar veya kullanıcılar bu verilere kesinlikle erişemez. Rol tabanlı erişim kontrolü ile hangi kullanıcının hangi verileri görebileceği detaylı şekilde yönetilir.</div>
+          <summary class="faq-question">Birden fazla tesisin enerji tüketimini tek platformdan takip edebilir miyim?<span class="faq-toggle">+</span></summary>
+          <div class="faq-answer">Evet. EnerjiIzleme çok kiracılı ve çok lokasyonlu mimarisiyle tasarlanmıştır. Firma → Bölge → Lokasyon hiyerarşisi sayesinde yüzlerce farklı saha, depo, fabrika veya şubeyi tek yönetim panelinden izleyebilirsiniz. Lokasyonlar arası tüketim karşılaştırması, en verimsiz tesislerin tespiti ve bölgesel maliyet analizleri bu yapı sayesinde mümkün olur.</div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-question">Verilerim güvende mi, veri güvenliği nasıl sağlanıyor?<span class="faq-toggle">+</span></summary>
+          <div class="faq-answer">Tüm veri iletimi TLS 1.3 şifreleme protokolüyle korunur — sahadan buluta her adımda. Çok kiracılı yapı sayesinde her müşterinin verileri tamamen izole edilir; başka firmalar veya kullanıcılar bu verilere kesinlikle erişemez. Rol tabanlı erişim kontrolüyle hangi kullanıcının hangi lokasyon ve cihaz verilerini görebileceği granüler düzeyde yönetilir. Tüm erişimler loglanır.</div>
         </details>
         <details class="faq-item">
           <summary class="faq-question">İnternet bağlantısı kesilirse veriler kaybolur mu?<span class="faq-toggle">+</span></summary>
-          <div class="faq-answer">Hayır. Çevrimdışı veri koruması özelliğimiz sayesinde internet bağlantısı kesildiğinde veriler yerel tamponda güvenle saklanır. Bağlantı yeniden kurulduğunda sistem otomatik olarak senkronize olur ve sıfır veri kaybı sağlanır. Bu özellik özellikle GSM bağlantısı zayıf veya aralıklı olan saha lokasyonları için kritik öneme sahiptir.</div>
+          <div class="faq-answer">Hayır, kesinlikle kaybolmaz. IoT gateway'imizde yerleşik çevrimdışı tampon bellek mevcuttur. İnternet veya GSM bağlantısı kesildiğinde veriler yerel bellekte güvenle saklanmaya devam eder. Bağlantı yeniden kurulduğunda sistem otomatik olarak senkronize olur ve sıfır veri kaybı sağlanır. Bu özellik özellikle GSM bağlantısı zayıf veya aralıklı olan uzak saha lokasyonları için kritik öneme sahiptir.</div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-question">Enerji izleme sistemi için ne kadar yatırım gereklidir?<span class="faq-toggle">+</span></summary>
+          <div class="faq-answer">Yatırım maliyeti tesisin büyüklüğüne, izlenecek cihaz sayısına ve bağlantı altyapısına göre değişmektedir. Genel kural olarak müşterilerimiz yatırımlarını 6-18 ayda geri kazanmaktadır. Reaktif güç cezası optimizasyonu ve yanlış fatura tespiti gibi hızlı kazanımlar, geri dönüş süresini önemli ölçüde kısaltır. Tesisinize özel fiyat ve ROI hesabı için satış ekibimizle iletişime geçebilirsiniz.</div>
         </details>
       </div>
     </div>
@@ -533,22 +609,18 @@
   <section class="blog-preview-section">
     <div class="container">
       <div class="section-header" data-reveal>
-        <div class="section-tag">Blog &amp; Kaynaklar</div>
-        <h2 class="section-title">Enerji Yönetimi<br /><span class="gradient-text">Uzman Rehberleri</span></h2>
-        <p class="section-desc">Endüstriyel enerji tasarrufu, izleme sistemleri ve maliyet optimizasyonu hakkında kapsamlı içerikler.</p>
+        <div class="section-tag">Blog &amp; Teknik Rehberler</div>
+        <h2 class="section-title">Enerji Yönetimi ve<br /><span class="gradient-text">Endüstriyel IoT Rehberleri</span></h2>
+        <p class="section-desc">Enerji tasarrufu, Modbus izleme, jeneratör yönetimi ve endüstriyel IoT konularında teknik içerikler.</p>
       </div>
       <div class="blog-grid" data-reveal data-delay="100">
         <a href="blog/endustriyel-enerji-izleme-sistemi-nedir/" class="blog-card">
           <div class="blog-card-top">
             <span class="blog-cat">Temel Kavramlar</span>
-            <h3>Endüstriyel Enerji İzleme Sistemi Nedir? Kapsamlı Rehber [2025]</h3>
-            <p>IoT sensörlerden yönetim merkezine kadar tüm süreci, faydaları ve kurulum adımlarını ayrıntılı anlatan kapsamlı rehber.</p>
+            <h3>Endüstriyel Enerji İzleme Sistemi Nedir? Kapsamlı Rehber</h3>
+            <p>IoT sensörlerden yönetim merkezine kadar tüm süreci, faydaları ve kurulum adımlarını anlatan kapsamlı rehber.</p>
           </div>
-          <div class="blog-card-meta">
-            <span>15 Ekim 2025</span>
-            <span class="blog-meta-sep">·</span>
-            <span>8 dk okuma</span>
-          </div>
+          <div class="blog-card-meta"><span>15 Ekim 2025</span><span class="blog-meta-sep">·</span><span>8 dk okuma</span></div>
         </a>
         <a href="blog/enerji-tasarrufu-yontemleri/" class="blog-card">
           <div class="blog-card-top">
@@ -556,23 +628,39 @@
             <h3>Endüstriyel İşletmelerde Enerji Tasarrufu: 10 Kanıtlanmış Yöntem</h3>
             <p>Fabrika ve üretim tesislerinde enerji maliyetlerini önemli ölçüde düşüren 10 pratik ve kanıtlanmış yöntem.</p>
           </div>
-          <div class="blog-card-meta">
-            <span>5 Kasım 2025</span>
-            <span class="blog-meta-sep">·</span>
-            <span>7 dk okuma</span>
-          </div>
+          <div class="blog-card-meta"><span>5 Kasım 2025</span><span class="blog-meta-sep">·</span><span>7 dk okuma</span></div>
         </a>
         <a href="blog/enerji-analizoru-nedir/" class="blog-card">
           <div class="blog-card-top">
             <span class="blog-cat green">Teknik Rehber</span>
-            <h3>Enerji Analizörü Nedir, Nasıl Çalışır? Teknik Rehber</h3>
+            <h3>Enerji Analizörü Nedir, Nasıl Çalışır?</h3>
             <p>Enerji analizörlerinin çalışma prensibi, ölçüm parametreleri, cihaz türleri ve doğru seçim kriterleri.</p>
           </div>
-          <div class="blog-card-meta">
-            <span>28 Kasım 2025</span>
-            <span class="blog-meta-sep">·</span>
-            <span>6 dk okuma</span>
+          <div class="blog-card-meta"><span>28 Kasım 2025</span><span class="blog-meta-sep">·</span><span>6 dk okuma</span></div>
+        </a>
+        <a href="blog/jenerator-izleme/" class="blog-card">
+          <div class="blog-card-top">
+            <span class="blog-cat">Cihaz Rehberi</span>
+            <h3>Jeneratör İzleme: Uzaktan Takip ve Yakıt Yönetimi</h3>
+            <p>Dizel jeneratörlerinizin yük, devir, yakıt tüketimi ve çalışma saatlerini uzaktan izleme rehberi.</p>
           </div>
+          <div class="blog-card-meta"><span>7 Aralık 2025</span><span class="blog-meta-sep">·</span><span>7 dk okuma</span></div>
+        </a>
+        <a href="blog/reaktif-role-izleme/" class="blog-card">
+          <div class="blog-card-top">
+            <span class="blog-cat orange">Güç Kalitesi</span>
+            <h3>Reaktif Güç ve Güç Faktörü İzleme Rehberi</h3>
+            <p>Reaktif güç cezalarını önlemek için güç faktörü takibi, kompanzasyon yönetimi ve optimizasyon stratejileri.</p>
+          </div>
+          <div class="blog-card-meta"><span>7 Aralık 2025</span><span class="blog-meta-sep">·</span><span>6 dk okuma</span></div>
+        </a>
+        <a href="blog/uzaktan-cihaz-konfigurasyonu/" class="blog-card">
+          <div class="blog-card-top">
+            <span class="blog-cat green">IoT Yönetimi</span>
+            <h3>Uzaktan Cihaz Konfigürasyonu: Sahaya Gitmeden Yönetim</h3>
+            <p>IoT cihazlarınızın parametre güncellemesi, firmware yükseltmesi ve yapılandırmasını uzaktan gerçekleştirin.</p>
+          </div>
+          <div class="blog-card-meta"><span>7 Aralık 2025</span><span class="blog-meta-sep">·</span><span>5 dk okuma</span></div>
         </a>
       </div>
       <div style="text-align:center;margin-top:40px;" data-reveal data-delay="200">
