@@ -34,6 +34,26 @@
         "publisher": {"@type": "Organization", "name": "EnerjiIzleme", "url": "https://enerji-izleme.com"}
       },
       {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Enerji faturası hangi tarife yapılarında hesaplanabilir?",
+            "acceptedAnswer": {"@type": "Answer", "text": "Tek zamanlı, çift zamanlı, üç zamanlı ve endüstriyel sanayi tarifelerini destekler. Tarife bilgileri sisteme girildikten sonra gerçek tüketim verisiyle otomatik fatura tahmini oluşturulur."}
+          },
+          {
+            "@type": "Question",
+            "name": "Reaktif güç cezası optimizasyonu nasıl çalışır?",
+            "acceptedAnswer": {"@type": "Answer", "text": "Sistem güç faktörünü sürekli izler ve kompanzasyon kondansatörlerini otomatik yönetir. Reaktif güç cezasını tamamen ortadan kaldırır."}
+          },
+          {
+            "@type": "Question",
+            "name": "Yanlış faturalandırmayı nasıl tespit edebilirim?",
+            "acceptedAnswer": {"@type": "Answer", "text": "Platform, dağıtım şirketi fatura değerleri ile gerçek sayaç okumalarını karşılaştırır. Fark varsa otomatik uyarı oluşturulur ve fazla tahsil edilen tutarlar belgelenir."}
+          }
+        ]
+      },
+      {
         "@type": "BreadcrumbList",
         "itemListElement": [
           {"@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://enerji-izleme.com/"},
@@ -72,8 +92,6 @@
       <nav aria-label="Breadcrumb">
         <ol class="breadcrumb">
           <li><a href="/">Ana Sayfa</a></li>
-        <li><a href="../../urunler/">Ürünler</a></li>
-        <li><a href="../../cozumler/">Çözümler</a></li>
           <li class="breadcrumb-sep" aria-hidden="true">/</li>
           <li><a href="../">Çözümler</a></li>
           <li class="breadcrumb-sep" aria-hidden="true">/</li>
@@ -121,6 +139,7 @@
     <div class="container">
       <div class="detail-grid">
         <div class="detail-features">
+          <p style="font-size:16px;color:var(--text-2);line-height:1.8;margin-bottom:32px;"><strong style="color:var(--text-1);">Enerji fatura yönetimi yazılımı</strong>, işletmenizin enerji giderlerini otomatik hesaplamanızı, reaktif güç cezalarını ortadan kaldırmanızı ve fatura hatalarını tespit etmenizi sağlar. Türkiye'deki tek zamanlı, çift zamanlı ve endüstriyel tarife yapılarına tam uyumlu olan modül; gerçek tüketim verinizi dağıtım şirketi faturasıyla karşılaştırarak yanlış tahsil edilen tutarları saniyeler içinde belirler.</p>
           <h2>Modül Özellikleri</h2>
           <ul class="detail-feature-list">
             <li>
@@ -173,7 +192,7 @@
 
           <div style="margin-top:36px;">
             <p style="font-size:15px;color:var(--text-2);line-height:1.75;">Kendi tesisiniz için kişiselleştirilmiş ROI analizi almak istiyorsanız <a href="../../iletisim/" style="color:var(--orange);">uzmanlarımızla iletişime geçin</a>. Mevcut faturalarınızı inceleyerek gerçekçi tasarruf projeksiyonu hazırlıyoruz.</p>
-            <p style="font-size:14px;color:var(--text-3);margin-top:12px;">İlgili: <a href="../../blog/enerji-tasarrufu-yontemleri/" style="color:var(--orange);">10 Kanıtlanmış Enerji Tasarrufu Yöntemi</a></p>
+            <p style="font-size:14px;color:var(--text-3);margin-top:12px;">İlgili: <a href="../../blog/enerji-tasarrufu-yontemleri/" style="color:var(--orange);">10 Kanıtlanmış Enerji Tasarrufu Yöntemi</a> · <a href="../../blog/reaktif-role-izleme/" style="color:var(--orange);">Reaktif Güç İzleme</a> · <a href="../../blog/karbon-ayak-izi-takibi/" style="color:var(--orange);">Karbon Ayak İzi Takibi</a></p>
           </div>
         </div>
 
@@ -192,6 +211,34 @@
             <div class="spec-row"><span class="spec-label">Reaktif Güç</span><span class="spec-value">Otomatik optimizasyon</span></div>
             <div class="spec-row"><span class="spec-label">Bildirim</span><span class="spec-value">SMS, E-posta</span></div>
           </div>
+        </div>
+      </div>
+      <div style="margin-top:72px;" data-reveal>
+        <div class="section-header" style="text-align:left;max-width:100%;margin-bottom:32px;">
+          <div class="section-tag" style="color:var(--orange);background:rgba(255,123,53,0.08);border-color:rgba(255,123,53,0.2);">SSS</div>
+          <h2 class="section-title" style="font-size:clamp(22px,3vw,32px);">Fatura &amp; Maliyet Modülü Hakkında<br /><span style="background:linear-gradient(135deg,var(--orange),var(--pink));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">Sık Sorulan Sorular</span></h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary class="faq-question">Enerji faturası hangi tarife yapılarında hesaplanabilir?<span class="faq-toggle">+</span></summary>
+            <div class="faq-answer">Türkiye'deki tüm tarife yapılarını destekler: tek zamanlı tarife, çift zamanlı tarife (gündüz/gece), üç zamanlı tarife (puant/gündüz/gece) ve endüstriyel sanayi tarifeleri. Tarife bilgileri sisteme girildikten sonra gerçek tüketim verinizle otomatik çarpışarak aylık fatura tahmini oluşturulur.</div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-question">Reaktif güç cezası optimizasyonu nasıl çalışır?<span class="faq-toggle">+</span></summary>
+            <div class="faq-answer">Sistem, güç faktörünü sürekli izler ve kompanzasyon kondansatör gruplarını otomatik devreye alıp çıkartır. Güç faktörü 0.95'in altına düşmeden önce uyarı verilir. Reaktif güç tüketimi faturaya yansımadan önce önlem alınmasını sağlayarak bu ceza kalemini tamamen ortadan kaldırır.</div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-question">Yanlış faturalandırmayı nasıl tespit edebilirim?<span class="faq-toggle">+</span></summary>
+            <div class="faq-answer">Platform, dağıtım şirketinin fatura değerlerini sisteme girebileceğiniz bir karşılaştırma modülü içerir. Gerçek sayaç okuma değerleri ile faturalanan değerler yan yana görüntülenir; fark varsa otomatik uyarı oluşturulur. Bu özellik özellikle çok sayaçlı ve çok abonelikli büyük tesisler için kritik öneme sahiptir.</div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-question">Enerji maliyeti raporları hangi formatlarda alınabilir?<span class="faq-toggle">+</span></summary>
+            <div class="faq-answer">Excel ve PDF formatlarında detaylı maliyet raporları oluşturulabilir. Raporlar; tesis bazlı, bölge bazlı, cihaz bazlı ve tarihsel karşılaştırmalı olarak düzenlenebilir. Belirli aralıklarla otomatik rapor oluşturma ve e-posta ile gönderme desteği mevcuttur.</div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-question">Pik güç yönetimi ile ne kadar tasarruf sağlanır?<span class="faq-toggle">+</span></summary>
+            <div class="faq-answer">Pik güç (sözleşme gücü) aşımı, faturalarda önemli bir ceza kalemi oluşturur. Sistem anlık güç tüketimini takip eder ve belirlenen eşiğe yaklaşıldığında uyarı verir veya önceliği düşük yükleri otomatik devre dışı bırakır. Sözleşme gücü aşımından kaynaklanan cezaların tamamen ortadan kaldırılması mümkündür.</div>
+          </details>
         </div>
       </div>
     </div>
@@ -226,7 +273,20 @@
       </div>
       <div class="footer-bottom">
         <span>© 2025 EnerjiIzleme. Tüm hakları saklıdır.</span>
-        <div class="live-indicator-footer"><span class="live-dot-small"></span>Sistem Aktif</div>
+        <div class="footer-bottom-center">
+          <a href="#" class="social-icon" aria-label="LinkedIn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><rect x="2" y="9" width="4" height="12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="4" cy="4" r="2" stroke="currentColor" stroke-width="1.8"/></svg>
+          </a>
+          <a href="#" class="social-icon" aria-label="X (Twitter)">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 4l16 16M4 20L20 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </a>
+          <a href="#" class="social-icon" aria-label="Instagram">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+          </a>
+        </div>
+        <div class="footer-bottom-right">
+          <div class="live-indicator-footer"><span class="live-dot-small"></span>Sistem Aktif</div>
+        </div>
       </div>
     </div>
   </footer>

@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Enerji Raporlama &amp; Analiz — Otomatik Raporlar | EnerjiIzleme</title>
+  <meta name="description" content="Enerji tüketimi raporlama ve analiz platformu. Otomatik rapor zamanlama, özelleştirilebilir dashboard, Excel/PDF export ve trend analizi. ISO 50001 uyumlu." />
+  <meta name="keywords" content="enerji raporlama, enerji analiz yazılımı, otomatik enerji raporu, dashboard, Excel PDF enerji raporu" />
+  <link rel="canonical" href="https://enerji-izleme.com/cozumler/raporlama-analiz/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Enerji Raporlama &amp; Analiz — Otomatik Raporlar | EnerjiIzleme" />
+  <meta property="og:description" content="Enerji tüketimi raporlama ve analiz platformu. Otomatik rapor zamanlama, dashboard, Excel/PDF export. ISO 50001 uyumlu." />
+  <meta property="og:url" content="https://enerji-izleme.com/cozumler/raporlama-analiz/" />
+  <meta property="og:image" content="https://enerji-izleme.com/assets/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Enerji Raporlama &amp; Analiz — Otomatik Raporlar | EnerjiIzleme" />
+  <meta name="twitter:description" content="Enerji tüketimi raporlama ve analiz platformu. Otomatik rapor zamanlama, dashboard, Excel/PDF export. ISO 50001 uyumlu." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@300;400;500;600;700;800;900&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../assets/style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://enerji-izleme.com/cozumler/raporlama-analiz/#software",
+        "name": "EnerjiIzleme — Raporlama & Analiz Modülü",
+        "description": "Enerji tüketimi raporlama ve analiz platformu. Otomatik rapor zamanlama, özelleştirilebilir dashboard, Excel/PDF export. ISO 50001 uyumlu.",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web",
+        "offers": {"@type": "Offer", "priceCurrency": "TRY"},
+        "publisher": {"@type": "Organization", "name": "EnerjiIzleme", "url": "https://enerji-izleme.com"}
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://enerji-izleme.com/"},
+          {"@type": "ListItem", "position": 2, "name": "Çözümler", "item": "https://enerji-izleme.com/cozumler/"},
+          {"@type": "ListItem", "position": 3, "name": "Raporlama & Analiz", "item": "https://enerji-izleme.com/cozumler/raporlama-analiz/"}
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Raporlar ne sıklıkla otomatik gönderilebilir?",
+            "acceptedAnswer": {"@type": "Answer", "text": "Günlük, haftalık, aylık ve özel aralıklarla otomatik rapor gönderimi tanımlanabilir. Her alıcı için farklı rapor türü ve sıklığı belirlenebilir."}
+          },
+          {
+            "@type": "Question",
+            "name": "ISO 50001 için hangi raporlar sağlanır?",
+            "acceptedAnswer": {"@type": "Answer", "text": "Enerji gözden geçirme raporu, enerji temel tüketim hattı (EnB), enerji performans göstergeleri (EnPI) ve önemli enerji kullanım alanları (EnUA) raporları. ISO 50001:2018 gerekliliklerine uygun format."}
+          },
+          {
+            "@type": "Question",
+            "name": "Veriler Excel'e nasıl aktarılır?",
+            "acceptedAnswer": {"@type": "Answer", "text": "İstenen tarih aralığı ve parametre seti seçilip tek tıkla Excel dosyası indirilir. Zaman damgası, cihaz adı, birim ve değer sütunları içeren standart format sunulur."}
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <nav class="navbar static-nav" id="navbar">
+    <div class="nav-inner">
+      <a href="/" class="brand" aria-label="EnerjiIzleme Ana Sayfa">
+        <div class="brand-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" fill="url(#bNavRA)"/><defs><linearGradient id="bNavRA" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#00c8ff"/><stop offset="100%" stop-color="#00ff88"/></linearGradient></defs></svg></div>
+        <span class="brand-text">Enerji<span class="brand-accent">İzleme</span></span>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Menüyü aç/kapat"><span></span><span></span><span></span></button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="/">Ana Sayfa</a></li>
+        <li><a href="../../urunler/">Ürünler</a></li>
+        <li><a href="../../cozumler/">Çözümler</a></li>
+        <li><a href="../../ozellikler/">Özellikler</a></li>
+        <li><a href="../../nasil-calisir/">Nasıl Çalışır</a></li>
+        <li><a href="../../sss/">SSS</a></li>
+        <li><a href="../../blog/">Blog</a></li>
+        <li><a href="../../iletisim/">İletişim</a></li>
+        <li><a href="https://m2m.enerji-izleme.com/" class="btn-nav">Giriş Yap</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="page-hero">
+    <div class="container">
+      <nav aria-label="Breadcrumb">
+        <ol class="breadcrumb">
+          <li><a href="/">Ana Sayfa</a></li>
+          <li class="breadcrumb-sep" aria-hidden="true">/</li>
+          <li><a href="../">Çözümler</a></li>
+          <li class="breadcrumb-sep" aria-hidden="true">/</li>
+          <li class="breadcrumb-current" aria-current="page">Raporlama &amp; Analiz</li>
+        </ol>
+      </nav>
+      <div class="page-hero-tag"><span class="pulse-dot blue-dot" style="margin-right:8px;"></span>Veri Odaklı Kararlar</div>
+      <h1>Raporlama &amp; Analiz<br /><span class="gradient-text">Veriden İçgörüye</span></h1>
+      <p class="page-hero-desc">Enerji tüketiminizi anlamlandırın. Özelleştirilebilir dashboard'lar, otomatik rapor zamanlaması ve derinlemesine trend analizi ile bilinçli tasarruf kararları alın.</p>
+      <div style="display:flex;gap:14px;flex-wrap:wrap;margin-top:28px;">
+        <a href="../../iletisim/" class="btn-primary">Demo Talep Edin <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 3l14 9-14 9V3z" fill="currentColor"/></svg></a>
+        <a href="../cok-lokasyonlu-izleme/" class="btn-ghost">Çok Lokasyonlu İzlemeyi İncele →</a>
+      </div>
+    </div>
+  </section>
+
+  <div style="background:rgba(0,200,255,0.03);border-top:1px solid rgba(0,200,255,0.1);border-bottom:1px solid rgba(0,200,255,0.1);padding:36px 0;">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <div class="stat-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2" stroke="#00c8ff" stroke-width="2"/><path d="M9 9h6M9 12h4" stroke="#00c8ff" stroke-width="2" stroke-linecap="round"/></svg></div>
+          <div class="stat-num">20+</div>
+          <div class="stat-label">Rapor Şablonu</div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <div class="stat-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z" stroke="#00ff88" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="14 2 14 8 20 8" stroke="#00ff88" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <div class="stat-num">Excel &amp; PDF</div>
+          <div class="stat-label">Export Formatları</div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <div class="stat-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke="#ff7b35" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="22 6 12 13 2 6" stroke="#ff7b35" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <div class="stat-num">Otomatik</div>
+          <div class="stat-label">E-posta Gönderimi</div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <div class="stat-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="#00c8ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <div class="stat-num">ISO 50001</div>
+          <div class="stat-label">Uyumlu Raporlama</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section class="detail-section">
+    <div class="container">
+      <div class="detail-grid">
+        <div class="detail-features">
+          <p style="font-size:16px;color:var(--text-2);line-height:1.8;margin-bottom:32px;"><strong style="color:var(--text-1);">Enerji raporlama ve analiz</strong> modülü, ham tüketim verilerini anlamlı iş içgörülerine dönüştürür. Özelleştirilebilir widget'larla oluşturulan dashboard'lar, her yönetici kademesine ihtiyacına uygun veriyi sunar. Otomatik rapor zamanlama özelliği sayesinde haftalık, aylık ve yıllık enerji raporları belirlenen kişilere otomatik olarak e-posta ile gönderilir; manuel rapor hazırlama yüküne son verilir.</p>
+          <h2>Modül Özellikleri</h2>
+          <ul class="detail-feature-list">
+            <li>
+              <div class="detail-feature-icon cyan-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M9 9h6M9 12h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+              <div>
+                <strong>Özelleştirilebilir Dashboard</strong>
+                Sürükle-bırak widget editörüyle kWh grafiği, maliyet özeti, alarm sayacı ve harmonik göstergelerini dilediğiniz gibi düzenleyin.
+              </div>
+            </li>
+            <li>
+              <div class="detail-feature-icon orange-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.8"/><path d="M12 6v6l4 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+              <div>
+                <strong>Otomatik Rapor Zamanlama</strong>
+                Günlük, haftalık veya aylık raporları belirli kişilere otomatik gönder. Sabah bildiriminde tüm tesisin dünkü tüketimi.
+              </div>
+            </li>
+            <li>
+              <div class="detail-feature-icon green-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><polyline points="14 2 14 8 20 8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+              <div>
+                <strong>Excel &amp; PDF Export</strong>
+                Tüm veri setleri Excel'e aktarılabilir; yönetim sunumları için hazır PDF raporlar oluşturulur.
+              </div>
+            </li>
+            <li>
+              <div class="detail-feature-icon blue-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+              <div>
+                <strong>Trend &amp; Karşılaştırma Analizi</strong>
+                Geçen yıl / geçen ay / hedef ile karşılaştırmalar. Mevsimsel dalgalanmaları ve anomalileri tespit edin.
+              </div>
+            </li>
+            <li>
+              <div class="detail-feature-icon cyan-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2L3 7l9 5 9-5-9-5zM3 17l9 5 9-5M3 12l9 5 9-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+              <div>
+                <strong>Maliyet Merkezi Raporlama</strong>
+                Departman, üretim hattı veya şube bazlı enerji maliyeti dağılımı. Muhasebe entegrasyonuna hazır çıktı.
+              </div>
+            </li>
+            <li>
+              <div class="detail-feature-icon green-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+              <div>
+                <strong>ISO 50001 Uyumlu Raporlama</strong>
+                Enerji temel tüketim hattı (EnB), enerji performans göstergeleri (EnPI) ve enerji gözden geçirme raporları. Belgelendirme denetimine hazırlık.
+              </div>
+            </li>
+          </ul>
+
+          <h2 style="margin-top:48px;">Kullanım Senaryoları</h2>
+          <div class="features-grid" style="grid-template-columns:repeat(2,1fr);margin-top:16px;">
+            <div class="feat-card">
+              <div class="feat-icon cyan-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9" cy="7" r="4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+              <h4>Üst Yönetim</h4>
+              <p>Haftalık 1 sayfalık özet raporu; enerji maliyeti ve tasarruf hedefi durumu.</p>
+            </div>
+            <div class="feat-card">
+              <div class="feat-icon orange-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+              <h4>Enerji Yöneticisi</h4>
+              <p>Saatlik ve günlük detay analizi, anomali tespiti ve optimizasyon önerileri.</p>
+            </div>
+            <div class="feat-card">
+              <div class="feat-icon green-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2L3 7l9 5 9-5-9-5zM3 17l9 5 9-5M3 12l9 5 9-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+              <h4>Muhasebe</h4>
+              <p>Tesis bazlı aylık enerji maliyet raporu, muhasebe sistemine entegrasyon.</p>
+            </div>
+            <div class="feat-card">
+              <div class="feat-icon blue-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+              <h4>ISO 50001 Denetimi</h4>
+              <p>Enerji politikası, EnB ve EnPI'ların belgelenmiş raporlaması.</p>
+            </div>
+          </div>
+
+          <div style="margin-top:48px;">
+            <p style="font-size:15px;color:var(--text-2);line-height:1.75;">Raporlama modülünü sisteminize nasıl entegre edeceğinizi öğrenmek için <a href="../../iletisim/" style="color:var(--cyan);">teknik ekibimizle iletişime geçin</a>.</p>
+            <p style="font-size:14px;color:var(--text-3);margin-top:12px;">İlgili: <a href="../../blog/enerji-tasarrufu-yontemleri/" style="color:var(--cyan);">Enerji Tasarrufu Yöntemleri</a> · <a href="../../blog/karbon-ayak-izi-takibi/" style="color:var(--cyan);">Karbon Ayak İzi Takibi</a> · <a href="../../blog/endustriyel-enerji-izleme-sistemi-nedir/" style="color:var(--cyan);">Enerji İzleme Sistemi Nedir?</a></p>
+          </div>
+
+          <div style="margin-top:72px;" data-reveal>
+            <div class="section-header" style="text-align:left;max-width:100%;margin-bottom:32px;">
+              <div class="section-tag">SSS</div>
+              <h2 class="section-title" style="font-size:clamp(22px,3vw,32px);">Raporlama &amp; Analiz Hakkında<br /><span class="gradient-text">Sık Sorulan Sorular</span></h2>
+            </div>
+            <div class="faq-list">
+              <details class="faq-item">
+                <summary class="faq-question">Raporlar ne sıklıkla otomatik gönderilebilir?<span class="faq-toggle">+</span></summary>
+                <div class="faq-answer">Günlük, haftalık, aylık ve özel aralıklarla otomatik rapor gönderimi tanımlanabilir. Her alıcı için farklı rapor türü ve sıklığı belirlenebilir. Örneğin enerji yöneticisi günlük detay raporu, genel müdür haftalık özet raporu alabilir.</div>
+              </details>
+              <details class="faq-item">
+                <summary class="faq-question">Raporlarda hangi metrikler yer alır?<span class="faq-toggle">+</span></summary>
+                <div class="faq-answer">Toplam ve saatlik kWh tüketimi, TL bazlı enerji maliyeti, CO₂ emisyon değeri, güç faktörü ortalaması, harmonik bozulma, reaktif güç tüketimi ve önceki dönemlerle karşılaştırma. Metrik seçimi özelleştirilebilir.</div>
+              </details>
+              <details class="faq-item">
+                <summary class="faq-question">ISO 50001 için hangi raporlar sağlanır?<span class="faq-toggle">+</span></summary>
+                <div class="faq-answer">Enerji gözden geçirme raporu, enerji temel tüketim hattı (EnB), enerji performans göstergeleri (EnPI) ve önemli enerji kullanım alanları (EnUA) raporları. Bu raporlar ISO 50001:2018 gerekliliklerine uygun formattadır.</div>
+              </details>
+              <details class="faq-item">
+                <summary class="faq-question">Dashboard kaç kişiyle paylaşılabilir?<span class="faq-toggle">+</span></summary>
+                <div class="faq-answer">Kullanıcı sayısında kısıt yoktur. Her kullanıcı kendi dashboard'unu özelleştirebilir. Salt okunur bağlantı (read-only link) oluşturarak harici paydaşlarla da paylaşım mümkündür.</div>
+              </details>
+              <details class="faq-item">
+                <summary class="faq-question">Veriler Excel'e nasıl aktarılır?<span class="faq-toggle">+</span></summary>
+                <div class="faq-answer">İstenen tarih aralığı ve parametre seti seçilip tek tıkla Excel dosyası indirilir. Zaman damgası, cihaz adı, birim ve değer sütunları içeren standart format sunulur; ayrıca özel sütun yapılandırması da desteklenir.</div>
+              </details>
+            </div>
+          </div>
+        </div>
+
+        <div class="detail-sidebar">
+          <div class="detail-cta-card">
+            <h3>Canlı Demo İsteyin</h3>
+            <p>30 dakikada kendi tesisinizde platformun nasıl çalıştığını görün.</p>
+            <a href="../../iletisim/" class="btn-primary" style="width:100%;justify-content:center;margin-top:4px;">Demo Talep Et</a>
+          </div>
+          <div class="detail-spec-card">
+            <h4>Raporlama Özellikleri</h4>
+            <div class="spec-row"><span class="spec-label">Şablon Sayısı</span><span class="spec-value">20+</span></div>
+            <div class="spec-row"><span class="spec-label">Format</span><span class="spec-value">Excel / PDF</span></div>
+            <div class="spec-row"><span class="spec-label">Zamanlama</span><span class="spec-value" style="color:var(--green);">✓</span></div>
+            <div class="spec-row"><span class="spec-label">E-posta</span><span class="spec-value" style="color:var(--green);">✓</span></div>
+            <div class="spec-row"><span class="spec-label">API</span><span class="spec-value" style="color:var(--green);">✓</span></div>
+            <div class="spec-row"><span class="spec-label">ISO 50001</span><span class="spec-value" style="color:var(--green);">✓</span></div>
+          </div>
+          <div class="detail-spec-card">
+            <h4>Analiz Metrikleri</h4>
+            <div class="spec-row"><span class="spec-label">kWh Tüketim</span><span class="spec-value" style="color:var(--green);">✓</span></div>
+            <div class="spec-row"><span class="spec-label">TL Maliyet</span><span class="spec-value" style="color:var(--green);">✓</span></div>
+            <div class="spec-row"><span class="spec-label">CO₂ Emisyon</span><span class="spec-value" style="color:var(--green);">✓</span></div>
+            <div class="spec-row"><span class="spec-label">Güç Kalitesi</span><span class="spec-value" style="color:var(--green);">✓</span></div>
+            <div class="spec-row"><span class="spec-label">Reaktif Güç</span><span class="spec-value" style="color:var(--green);">✓</span></div>
+            <div class="spec-row"><span class="spec-label">Benchmark</span><span class="spec-value" style="color:var(--green);">✓</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a href="/" class="brand footer-brand" aria-label="Ana Sayfa">
+            <div class="brand-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" fill="url(#footerRA)"/><defs><linearGradient id="footerRA" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#00c8ff"/><stop offset="100%" stop-color="#00ff88"/></linearGradient></defs></svg></div>
+            <span class="brand-text">Enerji<span class="brand-accent">İzleme</span></span>
+          </a>
+          <p class="footer-tagline">Sahadan merkeze kesintisiz endüstriyel enerji yönetimi.</p>
+        </div>
+        <div class="footer-links-col">
+          <div class="footer-col">
+            <h5>Çözümler</h5>
+            <ul>
+              <li><a href="../enerji-izleme-modulu/">Enerji İzleme</a></li>
+              <li><a href="../fatura-maliyet-yonetimi/">Fatura Modülü</a></li>
+              <li><a href="./">Raporlama &amp; Analiz</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h5>Kaynaklar</h5>
+            <ul>
+              <li><a href="../../blog/">Blog</a></li>
+              <li><a href="../../iletisim/">İletişim</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 EnerjiIzleme. Tüm hakları saklıdır.</span>
+        <div class="footer-bottom-center">
+          <a href="#" class="social-icon" aria-label="LinkedIn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><rect x="2" y="9" width="4" height="12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="4" cy="4" r="2" stroke="currentColor" stroke-width="1.8"/></svg>
+          </a>
+          <a href="#" class="social-icon" aria-label="X (Twitter)">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 4l16 16M4 20L20 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </a>
+          <a href="#" class="social-icon" aria-label="Instagram">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+          </a>
+        </div>
+        <div class="footer-bottom-right">
+          <div class="live-indicator-footer"><span class="live-dot-small"></span>Sistem Aktif</div>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="../../assets/script.js"></script>
+</body>
+</html>

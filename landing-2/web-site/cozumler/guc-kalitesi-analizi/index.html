@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Güç Kalitesi Analizi — THD ve Harmonik İzleme | EnerjiIzleme</title>
+  <meta name="description" content="Endüstriyel güç kalitesi analizi yazılımı. THD, harmonik spektrum, güç faktörü, voltaj sapması ve frekans izleme. Cihaz ömrünü uzatın, duruşları önleyin." />
+  <meta name="keywords" content="güç kalitesi analizi, harmonik analiz, THD izleme, voltaj sapması, güç faktörü ölçümü" />
+  <link rel="canonical" href="https://enerji-izleme.com/cozumler/guc-kalitesi-analizi/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Güç Kalitesi Analizi — THD ve Harmonik İzleme | EnerjiIzleme" />
+  <meta property="og:description" content="Endüstriyel güç kalitesi analizi. THD, harmonik spektrum, voltaj sapması ve frekans izleme ile cihaz ömrünü uzatın." />
+  <meta property="og:url" content="https://enerji-izleme.com/cozumler/guc-kalitesi-analizi/" />
+  <meta property="og:image" content="https://enerji-izleme.com/assets/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Güç Kalitesi Analizi — THD ve Harmonik İzleme | EnerjiIzleme" />
+  <meta name="twitter:description" content="Endüstriyel güç kalitesi analizi. THD, harmonik spektrum, voltaj sapması ve frekans izleme ile cihaz ömrünü uzatın." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@300;400;500;600;700;800;900&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../assets/style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://enerji-izleme.com/cozumler/guc-kalitesi-analizi/#software",
+        "name": "EnerjiIzleme — Güç Kalitesi Analizi",
+        "description": "Endüstriyel güç kalitesi analizi. THD, harmonik spektrum, güç faktörü, voltaj sapması izleme.",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web",
+        "offers": {"@type": "Offer", "priceCurrency": "TRY"},
+        "publisher": {"@type": "Organization", "name": "EnerjiIzleme", "url": "https://enerji-izleme.com"}
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://enerji-izleme.com/"},
+          {"@type": "ListItem", "position": 2, "name": "Çözümler", "item": "https://enerji-izleme.com/cozumler/"},
+          {"@type": "ListItem", "position": 3, "name": "Güç Kalitesi Analizi", "item": "https://enerji-izleme.com/cozumler/guc-kalitesi-analizi/"}
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Harmonik bozulma neden önemlidir?",
+            "acceptedAnswer": {"@type": "Answer", "text": "Harmonik bozulma, transformatörlerde ve motor sargılarında ek ısıya neden olur; ekipman ömrünü kısaltır ve enerji tüketimini artırır. Yüksek THD değerleri koruyucu rölelerin yanlış triplenmesine yol açabilir."}
+          },
+          {
+            "@type": "Question",
+            "name": "Hangi harmonik seviyeleri tehlikeli kabul edilir?",
+            "acceptedAnswer": {"@type": "Answer", "text": "IEC 61000-2-2 standardına göre düşük gerilim şebekesinde THD-V %8'in altında olmalıdır. 3. harmonik %5, 5. harmonik %6 ile sınırlıdır. EnerjiIzleme bu eşikler aşıldığında otomatik uyarı verir."}
+          },
+          {
+            "@type": "Question",
+            "name": "Faz dengesizliği motora nasıl zarar verir?",
+            "acceptedAnswer": {"@type": "Answer", "text": "%2'nin üzerindeki voltaj dengesizliği, motorlarda akım dengesizliğini %6-10 oranında artırır; bu da sargı ısınmasına ve erken arızaya yol açar."}
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <nav class="navbar static-nav" id="navbar">
+    <div class="nav-inner">
+      <a href="/" class="brand" aria-label="EnerjiIzleme Ana Sayfa">
+        <div class="brand-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" fill="url(#bNavG1)"/><defs><linearGradient id="bNavG1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#00c8ff"/><stop offset="100%" stop-color="#00ff88"/></linearGradient></defs></svg></div>
+        <span class="brand-text">Enerji<span class="brand-accent">İzleme</span></span>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Menüyü aç/kapat"><span></span><span></span><span></span></button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="/">Ana Sayfa</a></li>
+        <li><a href="../../urunler/">Ürünler</a></li>
+        <li><a href="../../cozumler/">Çözümler</a></li>
+        <li><a href="../../ozellikler/">Özellikler</a></li>
+        <li><a href="../../nasil-calisir/">Nasıl Çalışır</a></li>
+        <li><a href="../../sss/">SSS</a></li>
+        <li><a href="../../blog/">Blog</a></li>
+        <li><a href="../../iletisim/">İletişim</a></li>
+        <li><a href="https://m2m.enerji-izleme.com/" class="btn-nav">Giriş Yap</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="page-hero">
+    <div class="container">
+      <nav aria-label="Breadcrumb">
+        <ol class="breadcrumb">
+          <li><a href="/">Ana Sayfa</a></li>
+          <li class="breadcrumb-sep" aria-hidden="true">/</li>
+          <li><a href="../">Çözümler</a></li>
+          <li class="breadcrumb-sep" aria-hidden="true">/</li>
+          <li class="breadcrumb-current" aria-current="page">Güç Kalitesi Analizi</li>
+        </ol>
+      </nav>
+      <div class="page-hero-tag"><span class="pulse-dot blue-dot" style="margin-right:8px;"></span>Güç Kalitesi İzleme</div>
+      <h1>Güç Kalitesi Analizi<br /><span class="gradient-text">Harmonik &amp; THD İzleme</span></h1>
+      <p class="page-hero-desc">Harmonik bozulma, voltaj sapmaları ve faz dengesizliği; üretim duruşlarının, ekipman arızalarının ve enerji kayıplarının başlıca nedenidir. EnerjiIzleme güç kalitesi modülü bu sorunları kaynağında tespit eder.</p>
+      <div style="display:flex;gap:14px;flex-wrap:wrap;margin-top:28px;">
+        <a href="../../iletisim/" class="btn-primary">Demo Talep Edin <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 3l14 9-14 9V3z" fill="currentColor"/></svg></a>
+        <a href="../enerji-izleme-modulu/" class="btn-ghost">Enerji İzleme Modülünü İncele →</a>
+      </div>
+    </div>
+  </section>
+
+  <div style="background:rgba(79,139,255,0.03);border-top:1px solid rgba(79,139,255,0.15);border-bottom:1px solid rgba(79,139,255,0.15);padding:36px 0;">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <div class="stat-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2" stroke="#4f8bff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <div class="stat-num" style="color:#4f8bff;">50.</div>
+          <div class="stat-label">Harmonik Sıraya Kadar</div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <div class="stat-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2" stroke="#4f8bff" stroke-width="2"/><path d="M9 9h6M9 12h4" stroke="#4f8bff" stroke-width="2" stroke-linecap="round"/></svg></div>
+          <div class="stat-num" style="color:#4f8bff;">THD-V &amp; I</div>
+          <div class="stat-label">Eş Zamanlı</div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <div class="stat-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2L3 7l9 5 9-5-9-5zM3 17l9 5 9-5M3 12l9 5 9-5" stroke="#4f8bff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <div class="stat-num" style="color:#4f8bff;">3 Faz</div>
+          <div class="stat-label">Bağımsız İzleme</div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <div class="stat-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" stroke="#4f8bff" stroke-width="2"/><path d="M9 12l2 2 4-4" stroke="#4f8bff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <div class="stat-num" style="color:#4f8bff;">IEC 61000</div>
+          <div class="stat-label">Uyumlu</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section class="detail-section">
+    <div class="container">
+      <div class="detail-grid">
+        <div class="detail-features">
+          <p style="font-size:16px;color:var(--text-2);line-height:1.8;margin-bottom:32px;"><strong style="color:var(--text-1);">Güç kalitesi analizi</strong>, üretim hattındaki beklenmedik duruşların, motor arızalarının ve aşırı enerji tüketiminin kökenindeki harmonik bozulma, voltaj dip'leri ve faz dengesizliğini tespit eder. EnerjiIzleme, enerji analizörlerinden 2. harmonikten 50. harmoniğe kadar THD-V ve THD-I değerlerini gerçek zamanlı toplar; IEC 61000 standartlarına uygun raporlama sunar ve güç kalitesi sorunlarını ekipman hasar görmeden önce uyarır.</p>
+          <h2>Modül Özellikleri</h2>
+          <ul class="detail-feature-list">
+            <li>
+              <div class="detail-feature-icon blue-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+              <div>
+                <strong>Harmonik Spektrum Analizi</strong>
+                2. harmonikten 50. harmoniğe kadar her fazda ayrı ayrı THD-V ve THD-I değerleri. Frekans bazlı güç kalitesi haritası.
+              </div>
+            </li>
+            <li>
+              <div class="detail-feature-icon cyan-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.8"/><path d="M12 8v4l3 3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+              <div>
+                <strong>Güç Faktörü İzleme</strong>
+                Anlık cosφ ve ortalama güç faktörü takibi. Kompanzasyon kondansatörü performans doğrulaması.
+              </div>
+            </li>
+            <li>
+              <div class="detail-feature-icon orange-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 9v4M12 17h.01" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+              <div>
+                <strong>Voltaj Sapması Tespiti</strong>
+                Sag, swell ve kesinti olaylarının zaman damgalı kaydı. ITIC eğrisi uyumluluk analizi.
+              </div>
+            </li>
+            <li>
+              <div class="detail-feature-icon green-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+              <div>
+                <strong>Faz Dengesizliği Analizi</strong>
+                Üç faz arasındaki voltaj ve akım dengesizliği yüzdesi. Motor sargı hasarı riskini önceden uyar.
+              </div>
+            </li>
+            <li>
+              <div class="detail-feature-icon cyan-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M9 9h6M9 12h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+              <div>
+                <strong>Frekans İzleme</strong>
+                Şebeke frekansındaki sapmaları (50 Hz ±0.5 Hz) kayıt altına al. Frekans olaylarını raporla.
+              </div>
+            </li>
+            <li>
+              <div class="detail-feature-icon blue-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><polyline points="14 2 14 8 20 8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 13H8M16 17H8M10 9H8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+              <div>
+                <strong>IEC 61000 Raporlama</strong>
+                Güç kalitesi değerlerini uluslararası standartlara uygun formatta raporla. Tedarikçi ve enerji denetimi süreçlerini destekle.
+              </div>
+            </li>
+          </ul>
+
+          <h2 style="margin-top:48px;">Kullanım Senaryoları</h2>
+          <div class="features-grid" style="grid-template-columns:repeat(2,1fr);margin-top:16px;">
+            <div class="feat-card">
+              <div class="feat-icon blue-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2" stroke="currentColor" stroke-width="1.8"/></svg></div>
+              <h4>Üretim Tesisleri</h4>
+              <p>VFD, kaynak makineleri ve nonlineer yüklerden kaynaklanan harmonikleri tespit et.</p>
+            </div>
+            <div class="feat-card">
+              <div class="feat-icon cyan-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+              <h4>Veri Merkezleri</h4>
+              <p>UPS çıkış kalitesi ve PDU harmonik analizi ile sunucu arızalarını önle.</p>
+            </div>
+            <div class="feat-card">
+              <div class="feat-icon orange-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z" stroke="currentColor" stroke-width="1.8"/></svg></div>
+              <h4>Hastaneler</h4>
+              <p>Kritik medikal ekipmanın güç kalitesi gereksinimleri için sürekli izleme.</p>
+            </div>
+            <div class="feat-card">
+              <div class="feat-icon green-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.8"/><path d="M12 8v4l3 3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+              <h4>Yenilenebilir Enerji</h4>
+              <p>Güneş inverter harmonik enjeksiyonu ve şebeke entegrasyon kalitesini denetle.</p>
+            </div>
+          </div>
+
+          <div style="margin-top:48px;">
+            <p style="font-size:15px;color:var(--text-2);line-height:1.75;">Güç kalitesi analizi hakkında teknik destek almak için <a href="../../iletisim/" style="color:var(--cyan);">uzman ekibimizle iletişime geçin</a>.</p>
+            <p style="font-size:14px;color:var(--text-3);margin-top:12px;">İlgili: <a href="../../blog/enerji-analizoru-nedir/" style="color:var(--cyan);">Enerji Analizörü Rehberi</a> · <a href="../../blog/reaktif-role-izleme/" style="color:var(--cyan);">Reaktif Güç İzleme</a> · <a href="../../blog/endustriyel-enerji-izleme-sistemi-nedir/" style="color:var(--cyan);">Enerji İzleme Sistemi Nedir?</a></p>
+          </div>
+
+          <div style="margin-top:72px;" data-reveal>
+            <div class="section-header" style="text-align:left;max-width:100%;margin-bottom:32px;">
+              <div class="section-tag">SSS</div>
+              <h2 class="section-title" style="font-size:clamp(22px,3vw,32px);">Güç Kalitesi Analizi Hakkında<br /><span class="gradient-text">Sık Sorulan Sorular</span></h2>
+            </div>
+            <div class="faq-list">
+              <details class="faq-item">
+                <summary class="faq-question">Harmonik bozulma neden önemlidir?<span class="faq-toggle">+</span></summary>
+                <div class="faq-answer">Harmonik bozulma, transformatörlerde ve motor sargılarında ek ısıya neden olur; bu da ekipman ömrünü kısaltır ve enerji tüketimini artırır. Yüksek THD değerleri aynı zamanda koruyucu rölelerin yanlış triplenmesine yol açabilir.</div>
+              </details>
+              <details class="faq-item">
+                <summary class="faq-question">Hangi harmonik seviyeleri tehlikeli kabul edilir?<span class="faq-toggle">+</span></summary>
+                <div class="faq-answer">IEC 61000-2-2 standardına göre düşük gerilim şebekesinde toplam harmonik bozulma (THD-V) %8'in altında olmalıdır. Bireysel harmonikler için 3. harmonik %5, 5. harmonik %6 ile sınırlıdır. EnerjiIzleme bu eşikler aşıldığında otomatik uyarı verir.</div>
+              </details>
+              <details class="faq-item">
+                <summary class="faq-question">Güç kalitesi sorunları nasıl çözülür?<span class="faq-toggle">+</span></summary>
+                <div class="faq-answer">Harmonikler için pasif veya aktif filtreler, reaktif güç için kondansatör grupları, voltaj dalgalanmaları için UPS veya statik voltaj regülatörü kullanılır. EnerjiIzleme önce sorunu tespit eder, ardından hangi çözümün uygulanacağını belirlemek için yeterli veriyi sağlar.</div>
+              </details>
+              <details class="faq-item">
+                <summary class="faq-question">Faz dengesizliği motora nasıl zarar verir?<span class="faq-toggle">+</span></summary>
+                <div class="faq-answer">%2'nin üzerindeki voltaj dengesizliği, motorlarda akım dengesizliğini %6-10 oranında artırır; bu da sargı ısınmasına ve erken arızaya yol açar. Faz dengesizliğinin sürekli izlenmesi motor bakım maliyetlerini önemli ölçüde düşürür.</div>
+              </details>
+              <details class="faq-item">
+                <summary class="faq-question">Güç kalitesi raporları hangi formatlarda alınabilir?<span class="faq-toggle">+</span></summary>
+                <div class="faq-answer">IEC 61000-4-30 uyumlu PDF raporlar, ham veri CSV/Excel çıktısı ve otomatik e-posta gönderimi desteklenir. Raporlar; günlük, haftalık, aylık ve özel tarih aralıkları için oluşturulabilir.</div>
+              </details>
+            </div>
+          </div>
+        </div>
+
+        <div class="detail-sidebar">
+          <div class="detail-cta-card">
+            <h3>Canlı Demo İsteyin</h3>
+            <p>Güç kalitesi analizini kendi tesisinizde 30 dakikada keşfedin.</p>
+            <a href="../../iletisim/" class="btn-primary" style="width:100%;justify-content:center;margin-top:4px;">Demo Talep Et</a>
+          </div>
+          <div class="detail-spec-card">
+            <h4>Güç Kalitesi Parametreleri</h4>
+            <div class="spec-row"><span class="spec-label">THD-V</span><span class="spec-value" style="color:var(--green);">✓</span></div>
+            <div class="spec-row"><span class="spec-label">THD-I</span><span class="spec-value" style="color:var(--green);">✓</span></div>
+            <div class="spec-row"><span class="spec-label">Harmonik</span><span class="spec-value">2–50</span></div>
+            <div class="spec-row"><span class="spec-label">cosφ</span><span class="spec-value" style="color:var(--green);">✓</span></div>
+            <div class="spec-row"><span class="spec-label">Faz Dengesizliği</span><span class="spec-value" style="color:var(--green);">✓</span></div>
+            <div class="spec-row"><span class="spec-label">Frekans</span><span class="spec-value" style="color:var(--green);">✓</span></div>
+          </div>
+          <div class="detail-spec-card">
+            <h4>Standart Uyumluluk</h4>
+            <div class="spec-row"><span class="spec-label">IEC 61000-4-30</span><span class="spec-value" style="color:var(--green);">✓</span></div>
+            <div class="spec-row"><span class="spec-label">EN 50160</span><span class="spec-value" style="color:var(--green);">✓</span></div>
+            <div class="spec-row"><span class="spec-label">ITIC Eğrisi</span><span class="spec-value" style="color:var(--green);">✓</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a href="/" class="brand footer-brand" aria-label="Ana Sayfa">
+            <div class="brand-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" fill="url(#footerG1)"/><defs><linearGradient id="footerG1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#00c8ff"/><stop offset="100%" stop-color="#00ff88"/></linearGradient></defs></svg></div>
+            <span class="brand-text">Enerji<span class="brand-accent">İzleme</span></span>
+          </a>
+          <p class="footer-tagline">Sahadan merkeze kesintisiz endüstriyel enerji yönetimi.</p>
+        </div>
+        <div class="footer-links-col">
+          <div class="footer-col">
+            <h5>Çözümler</h5>
+            <ul>
+              <li><a href="../enerji-izleme-modulu/">Enerji İzleme</a></li>
+              <li><a href="../fatura-maliyet-yonetimi/">Fatura Modülü</a></li>
+              <li><a href="./">Güç Kalitesi</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h5>Kaynaklar</h5>
+            <ul>
+              <li><a href="../../blog/">Blog</a></li>
+              <li><a href="../../iletisim/">İletişim</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 EnerjiIzleme. Tüm hakları saklıdır.</span>
+        <div class="footer-bottom-center">
+          <a href="#" class="social-icon" aria-label="LinkedIn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><rect x="2" y="9" width="4" height="12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="4" cy="4" r="2" stroke="currentColor" stroke-width="1.8"/></svg>
+          </a>
+          <a href="#" class="social-icon" aria-label="X (Twitter)">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 4l16 16M4 20L20 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </a>
+          <a href="#" class="social-icon" aria-label="Instagram">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+          </a>
+        </div>
+        <div class="footer-bottom-right">
+          <div class="live-indicator-footer"><span class="live-dot-small"></span>Sistem Aktif</div>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="../../assets/script.js"></script>
+</body>
+</html>

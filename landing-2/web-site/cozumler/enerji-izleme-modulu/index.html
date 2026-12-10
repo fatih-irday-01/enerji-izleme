@@ -41,6 +41,26 @@
           {"@type": "ListItem", "position": 3, "name": "Enerji İzleme Modülü", "item": "https://enerji-izleme.com/cozumler/enerji-izleme-modulu/"}
         ]
       }
+      ,{
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Enerji izleme modülü hangi verileri toplar?",
+            "acceptedAnswer": {"@type": "Answer", "text": "Aktif güç, reaktif güç, güç faktörü, voltaj, akım, enerji tüketimi (kWh) ve harmonik bozulma verilerini toplar. İzlenen parametre seti bağlı cihaza göre değişir."}
+          },
+          {
+            "@type": "Question",
+            "name": "Kaç cihazı aynı anda izleyebilir?",
+            "acceptedAnswer": {"@type": "Answer", "text": "Platform 500'den fazla eş zamanlı cihazı destekler. Farklı şehirlerdeki tesisler ve karma cihaz envanteri aynı platformdan yönetilebilir."}
+          },
+          {
+            "@type": "Question",
+            "name": "Veri güncelleme hızı nedir?",
+            "acceptedAnswer": {"@type": "Answer", "text": "1 saniye ile 60 saniye arasında ayarlanabilir. Kritik alarm durumları için 1 saniyelik güncelleme önerilir."}
+          }
+        ]
+      }
     ]
   }
   </script>
@@ -72,8 +92,6 @@
       <nav aria-label="Breadcrumb">
         <ol class="breadcrumb">
           <li><a href="/">Ana Sayfa</a></li>
-        <li><a href="../../urunler/">Ürünler</a></li>
-        <li><a href="../../cozumler/">Çözümler</a></li>
           <li class="breadcrumb-sep" aria-hidden="true">/</li>
           <li><a href="../">Çözümler</a></li>
           <li class="breadcrumb-sep" aria-hidden="true">/</li>
@@ -90,10 +108,41 @@
     </div>
   </section>
 
+  <div style="background:rgba(0,200,255,0.03);border-top:1px solid rgba(0,200,255,0.1);border-bottom:1px solid rgba(0,200,255,0.1);padding:36px 0;">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <div class="stat-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" stroke="#00c8ff" stroke-width="2"/><path d="M8 21h8M12 17v4" stroke="#00c8ff" stroke-width="2" stroke-linecap="round"/></svg></div>
+          <div class="stat-num">500+</div>
+          <div class="stat-label">Eş Zamanlı Cihaz</div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <div class="stat-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" stroke="#00ff88" stroke-width="2"/><path d="M12 6v6l4 2" stroke="#00ff88" stroke-width="2" stroke-linecap="round"/></svg></div>
+          <div class="stat-num">1-60 sn</div>
+          <div class="stat-label">Veri Güncelleme Sıklığı</div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <div class="stat-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2" stroke="#ff7b35" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <div class="stat-num">%99.9</div>
+          <div class="stat-label">Uptime SLA</div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <div class="stat-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2L3 7l9 5 9-5-9-5zM3 17l9 5 9-5M3 12l9 5 9-5" stroke="#00c8ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <div class="stat-num">10 yıl+</div>
+          <div class="stat-label">Veri Saklama</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <section class="detail-section">
     <div class="container">
       <div class="detail-grid">
         <div class="detail-features">
+          <p style="font-size:16px;color:var(--text-2);line-height:1.8;margin-bottom:32px;"><strong style="color:var(--text-1);">Enerji izleme yazılımı</strong>, işletmenizin elektrik tüketimini gerçek zamanlı olarak takip etmenizi, güç kalitesi sorunlarını erkenden tespit etmenizi ve enerji maliyetlerini optimize etmenizi sağlar. EnerjiIzleme modülü; enerji analizörlerinden, reaktif güç kontrol rölelerinden ve akıllı sayaçlardan gelen verileri Modbus RTU/TCP ve BACnet protokolleri üzerinden toplar, TLS şifreli iletimle buluta aktarır ve web tabanlı panelde anlık görselleştirir.</p>
           <h2>Modül Özellikleri</h2>
           <ul class="detail-feature-list">
             <li>
@@ -166,7 +215,7 @@
 
           <div style="margin-top:48px;">
             <p style="font-size:15px;color:var(--text-2);line-height:1.75;">Enerji izleme modülünün sisteminize nasıl entegre edileceğini, desteklediğimiz protokolleri ve kurulum sürecini öğrenmek için <a href="../../iletisim/" style="color:var(--cyan);">teknik ekibimizle iletişime geçin</a>.</p>
-            <p style="font-size:14px;color:var(--text-3);margin-top:12px;">İlgili: <a href="../../blog/endustriyel-enerji-izleme-sistemi-nedir/" style="color:var(--cyan);">Enerji İzleme Sistemi Nedir?</a> · <a href="../../blog/enerji-analizoru-nedir/" style="color:var(--cyan);">Enerji Analizörü Rehberi</a></p>
+            <p style="font-size:14px;color:var(--text-3);margin-top:12px;">İlgili: <a href="../../blog/endustriyel-enerji-izleme-sistemi-nedir/" style="color:var(--cyan);">Enerji İzleme Sistemi Nedir?</a> · <a href="../../blog/enerji-analizoru-nedir/" style="color:var(--cyan);">Enerji Analizörü Rehberi</a> · <a href="../../blog/reaktif-role-izleme/" style="color:var(--cyan);">Reaktif Güç İzleme</a> · <a href="../../blog/jenerator-izleme/" style="color:var(--cyan);">Jeneratör İzleme</a></p>
           </div>
         </div>
 
@@ -194,6 +243,35 @@
             <div class="spec-row"><span class="spec-label">Su Sayacı</span><span class="spec-value" style="color:var(--green);">✓</span></div>
             <div class="spec-row"><span class="spec-label">Rektifiyerler</span><span class="spec-value" style="color:var(--green);">✓</span></div>
           </div>
+        </div>
+      </div>
+
+      <div style="margin-top:72px;" data-reveal>
+        <div class="section-header" style="text-align:left;max-width:100%;margin-bottom:32px;">
+          <div class="section-tag">SSS</div>
+          <h2 class="section-title" style="font-size:clamp(22px,3vw,32px);">Enerji İzleme Modülü Hakkında<br /><span class="gradient-text">Sık Sorulan Sorular</span></h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary class="faq-question">Enerji izleme modülü hangi verileri toplar?<span class="faq-toggle">+</span></summary>
+            <div class="faq-answer">Aktif güç (kW), reaktif güç (kVAr), görünür güç (kVA), güç faktörü (cosφ), voltaj (V), akım (A), enerji tüketimi (kWh), harmonik bozulma (THD-V, THD-I) ve faz dengesizliği verilerini toplar. İzlenen parametre seti bağlı cihaza ve modele göre değişir.</div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-question">Sistemin anlık veri güncelleme hızı nedir?<span class="faq-toggle">+</span></summary>
+            <div class="faq-answer">Veri güncelleme sıklığı 1 saniye ile 60 saniye arasında ayarlanabilir. Kritik alarm durumları için 1 saniyelik güncelleme önerilirken, uzun dönem trend analizi için 15-60 saniyelik aralık uygundur. Güncelleme hızı bağlı cihaz sayısına ve ağ kapasitesine göre optimize edilir.</div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-question">Kaç cihazı aynı anda izleyebilir?<span class="faq-toggle">+</span></summary>
+            <div class="faq-answer">Platform 500'den fazla eş zamanlı cihazı destekler. Tek bir lokasyondaki birden fazla enerji analizörü, farklı şehirlerdeki tesisler ve karma cihaz envanteri (analizörler, jeneratörler, UPS'ler, su sayaçları) aynı platformdan yönetilebilir.</div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-question">Enerji izleme verilerini başka sistemlerle entegre edebilir miyim?<span class="faq-toggle">+</span></summary>
+            <div class="faq-answer">Evet. EnerjiIzleme, REST API üzerinden veri çekme imkânı sunar. ERP, MES ve SCADA sistemleriyle entegrasyon mümkündür. Ayrıca Excel ve PDF raporlarını otomatik olarak belirli kişilere e-posta ile gönderebilirsiniz.</div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-question">Güç kalitesi analizi neler içerir?<span class="faq-toggle">+</span></summary>
+            <div class="faq-answer">2. harmonikten 50. harmoniğe kadar THD-V ve THD-I değerleri, voltaj dip/yükselme tespiti, faz dengesizliği, frekans sapması ve kısa süreli kesintilerin kaydı. Harmonik analiz özellikle VFD'ler, kaynak makineleri ve nonlineer yükler nedeniyle güç kalitesi sorunları yaşayan tesisler için kritiktir.</div>
+          </details>
         </div>
       </div>
     </div>
@@ -228,7 +306,20 @@
       </div>
       <div class="footer-bottom">
         <span>© 2025 EnerjiIzleme. Tüm hakları saklıdır.</span>
-        <div class="live-indicator-footer"><span class="live-dot-small"></span>Sistem Aktif</div>
+        <div class="footer-bottom-center">
+          <a href="#" class="social-icon" aria-label="LinkedIn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><rect x="2" y="9" width="4" height="12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="4" cy="4" r="2" stroke="currentColor" stroke-width="1.8"/></svg>
+          </a>
+          <a href="#" class="social-icon" aria-label="X (Twitter)">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 4l16 16M4 20L20 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </a>
+          <a href="#" class="social-icon" aria-label="Instagram">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+          </a>
+        </div>
+        <div class="footer-bottom-right">
+          <div class="live-indicator-footer"><span class="live-dot-small"></span>Sistem Aktif</div>
+        </div>
       </div>
     </div>
   </footer>
