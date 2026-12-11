@@ -15,6 +15,9 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="İletişim | EnerjiIzleme" />
   <meta name="twitter:description" content="Enerji izleme sistemi hakkında bilgi almak veya demo talep etmek için iletişime geçin." />
+  <meta name="twitter:image" content="https://enerji-izleme.com/assets/og-image.jpg" />
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="../assets/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@300;400;500;600;700;800;900&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
@@ -179,8 +182,8 @@
                 <input type="email" id="email" name="email" placeholder="e-posta@firma.com" required autocomplete="email" />
               </div>
               <div class="form-group">
-                <label for="phone">Telefon</label>
-                <input type="tel" id="phone" name="phone" placeholder="+90 5XX XXX XX XX" autocomplete="tel" />
+                <label for="phone">Telefon *</label>
+                <input type="tel" id="phone" name="phone" placeholder="+90 5XX XXX XX XX" required autocomplete="tel" />
               </div>
             </div>
             <div class="form-group">
@@ -196,8 +199,8 @@
               </select>
             </div>
             <div class="form-group">
-              <label for="message">Mesajınız</label>
-              <textarea id="message" name="message" placeholder="Tesisiniz hakkında kısa bilgi ve beklentilerinizi paylaşın..."></textarea>
+              <label for="message">Mesajınız *</label>
+              <textarea id="message" name="message" placeholder="Tesisiniz hakkında kısa bilgi ve beklentilerinizi paylaşın..." required></textarea>
             </div>
             <button type="submit" class="btn-primary" style="width:100%;justify-content:center;">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 3l14 9-14 9V3z" fill="currentColor"/></svg>

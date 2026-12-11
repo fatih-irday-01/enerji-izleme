@@ -230,15 +230,65 @@ document.querySelectorAll('.flow-step').forEach((step, i) => {
 /* ---- CONTACT FORM ---- */
 const contactForm = document.getElementById('contactForm');
 if (contactForm) {
-  contactForm.addEventListener('submit', e => {
+  function showFieldError(id, msg) {
+    const el = document.getElementById(id);
+    if (!el) return;
+    el.style.borderColor = '#ff4d4d';
+    let err = el.parentElement.querySelector('.field-error');
+    if (!err) {
+      err = document.createElement('span');
+      err.className = 'field-error';
+      err.style.cssText = 'color:#ff4d4d;font-size:12px;margin-top:4px;display:block;';
+      el.parentElement.appendChild(err);
+    }
+    err.textContent = msg;
+  }
+
+  function clearFieldErrors() {
+    contactForm.querySelectorAll('.field-error').forEach(el => el.remove());
+    contactForm.querySelectorAll('input,textarea').forEach(el => el.style.borderColor = '');
+  }
+
+  contactForm.addEventListener('submit', async e => {
     e.preventDefault();
+    clearFieldErrors();
+
+    const name    = contactForm.querySelector('#name').value.trim();
+    const email   = contactForm.querySelector('#email').value.trim();
+    const phone   = contactForm.querySelector('#phone').value.trim();
+    const message = contactForm.querySelector('#message').value.trim();
+
+    let hasError = false;
+    if (!name)    { showFieldError('name', 'Ad soyad zorunludur.');   hasError = true; }
+    if (!email)   { showFieldError('email', 'E-posta zorunludur.');   hasError = true; }
+    else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+                   showFieldError('email', 'Geçerli bir e-posta girin.'); hasError = true; }
+    if (!phone)   { showFieldError('phone', 'Telefon zorunludur.');   hasError = true; }
+    if (!message) { showFieldError('message', 'Mesaj zorunludur.');   hasError = true; }
+    if (hasError) return;
+
     const btn = contactForm.querySelector('button[type="submit"]');
-    btn.textContent = 'Gönderildi!';
+    const originalHTML = btn.innerHTML;
+    btn.innerHTML = 'Gönderiliyor…';
     btn.disabled = true;
-    setTimeout(() => {
-      btn.textContent = 'Mesajınızı Gönderin';
+
+    try {
+      const res  = await fetch('send_mail.php', { method: 'POST', body: new FormData(contactForm) });
+      const data = await res.json();
+
+      if (data.success) {
+        btn.innerHTML = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg> Mesajınız İletildi!';
+        contactForm.reset();
+        setTimeout(() => { btn.innerHTML = originalHTML; btn.disabled = false; }, 4000);
+      } else {
+        btn.innerHTML = originalHTML;
+        btn.disabled = false;
+        alert('Hata: ' + (data.message || 'Lütfen tekrar deneyin.'));
+      }
+    } catch {
+      btn.innerHTML = originalHTML;
       btn.disabled = false;
-      contactForm.reset();
-    }, 3000);
+      alert('Sunucuya bağlanılamadı, lütfen tekrar deneyin.');
+    }
   });
 }

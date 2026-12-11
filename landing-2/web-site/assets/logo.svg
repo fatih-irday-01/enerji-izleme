@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 48" fill="none">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00c8ff"/>
+      <stop offset="100%" stop-color="#00ff88"/>
+    </linearGradient>
+  </defs>
+  <rect width="40" height="40" x="0" y="4" rx="9" fill="#0a0f1e"/>
+  <path d="M22 7L10 22h10l-2 13 14-16H22L22 7z" fill="url(#g)"/>
+  <text x="50" y="31" font-family="Exo 2, sans-serif" font-size="22" font-weight="800" fill="#ffffff">Enerji<tspan fill="#00c8ff">İzleme</tspan></text>
+</svg>
