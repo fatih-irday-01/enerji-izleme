@@ -857,12 +857,6 @@ img { display: block; max-width: 100%; }
   padding: 48px 0 32px;
   background: rgba(0,0,0,0.2);
 }
-.footer-grid {
-  display: grid;
-  grid-template-columns: 1fr 2fr;
-  gap: 48px;
-  margin-bottom: 36px;
-}
 .footer-brand { margin-bottom: 14px; }
 .footer-tagline { font-size: 13px; color: var(--text-muted); line-height: 1.6; margin-bottom: 16px; max-width: 280px; }
 .footer-badges { display: flex; gap: 8px; flex-wrap: wrap; }
@@ -875,7 +869,6 @@ img { display: block; max-width: 100%; }
   color: var(--text-muted);
   letter-spacing: 0.04em;
 }
-.footer-links-col { display: flex; gap: 40px; flex-wrap: wrap; }
 .footer-col h5 {
   font-family: 'Exo 2', sans-serif;
   font-size: 12px;

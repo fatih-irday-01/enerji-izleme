@@ -1425,7 +1425,7 @@ body {
   letter-spacing: 0.5px;
 }
 
-.footer-links-col { display: flex; gap: 60px; }
+.footer-links-col { display: -webkit-inline-box; gap: 60px; }
 
 .footer-col h5 {
   font-family: var(--ff-head);

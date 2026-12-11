@@ -104,7 +104,7 @@
           <h2 id="calisma-prensibi">Çalışma Prensibi</h2>
           <p>Enerji analizörleri, elektrik sisteminize akım trafolarıyla bağlanır. Voltaj ölçümü doğrudan yapılırken, akım ölçümü için kabloya geçirilen toroid tipli veya açılır-kapanır tipli akım trafoları kullanılır. Bu sayede enerji analizörünü bağlarken mevcut tesisat devre dışı bırakılmak zorunda kalınmaz.</p>
 
-          <p>Cihaz, voltaj ve akım sinyallerini anlık (genellikle 50 kez/saniye veya daha fazla) örnekler ve dijital sinyal işleme algoritmalarıyla gerçek güç değerlerini hesaplar. Hesaplanan değerler dahili bellekte saklanır ve Modbus, BACnet, SNMP gibi endüstriyel protokollerle merkezi sisteme gönderilir.</p>
+          <p>Cihaz, voltaj ve akım sinyallerini anlık (genellikle 50 kez/saniye veya daha fazla) örnekler ve dijital sinyal işleme algoritmalarıyla gerçek güç değerlerini hesaplar. Hesaplanan değerler dahili bellekte saklanır ve Modbus, CAN Bus, SNMP gibi endüstriyel protokollerle merkezi sisteme gönderilir.</p>
 
           <h2 id="parametreler">Hangi Parametreleri Ölçer?</h2>
 
@@ -156,7 +156,7 @@
           <p>IEC 62053-21 standardına göre analizörler sınıflandırılır. Sınıf 0.5 veya Sınıf 1 cihazlar endüstriyel izleme için yeterlidir. Faturalandırma amaçlı kullanımda Sınıf 0.2S gerekebilir.</p>
 
           <h3>2. Haberleşme Protokolü</h3>
-          <p>Mevcut ağ altyapınıza uygun protokol seçimi kritiktir. RS-485 kablo altyapısı varsa Modbus RTU, Ethernet ağı varsa Modbus TCP veya BACnet/IP tercih edilebilir. EnerjiIzleme platformu her iki protokolü de desteklemektedir.</p>
+          <p>Mevcut ağ altyapınıza uygun protokol seçimi kritiktir. RS-485 kablo altyapısı varsa Modbus RTU, Ethernet ağı varsa Modbus TCP veya CAN Bus tercih edilebilir. EnerjiIzleme platformu her iki protokolü de desteklemektedir.</p>
 
           <h3>3. Akım Trafo Kapasitesi</h3>
           <p>Sisteminizin maksimum akım değerine uygun akım trafosu seçilmelidir. Pano içi kurulum için toroid tipi, mevcut kabloya montaj için açılır-kapanır (klemens tipi) trafo tercih edilebilir.</p>
